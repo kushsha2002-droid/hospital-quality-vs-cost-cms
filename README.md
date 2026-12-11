@@ -26,7 +26,7 @@
 
 ![three outcomes](outputs/spending_vs_three_outcomes.png)
 
-**Dashboard:** open `docs/index.html` (switch between readmissions, deaths and safety; filter by state and ownership; search a hospital). It runs offline and works on GitHub Pages.
+**Live dashboard:** https://kushsha2002-droid.github.io/hospital-quality-vs-cost-cms/ (or open `docs/index.html` locally) (switch between readmissions, deaths and safety; filter by state and ownership; search a hospital). It runs offline and works on GitHub Pages.
 
 ## Data
 Public CMS Care Compare files from the Provider Data Catalog (data.cms.gov):
