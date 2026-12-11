@@ -1,0 +1,772 @@
+facility_id,facility_name,state,county,readm_rate,discharges,compared_to_national,mspb,mort_rate,psi90,hospital_type,ownership,star_rating,quadrant
+050738,GREATER EL MONTE COMMUNITY HOSPITAL,CA,LOS ANGELES,16.7,700.0,Not Available,1.43,4.8,0.92,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+050745,CHAPMAN GLOBAL MEDICAL CENTER,CA,ORANGE,16.6,410.0,Not Available,1.42,4.0,0.91,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+450370,COLUMBUS COMMUNITY HOSPITAL,TX,COLORADO,16.5,254.0,Not Available,1.42,4.7,0.97,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+050747,COASTAL COMMUNITIES HOSPITAL,CA,ORANGE,16.4,269.0,Not Available,1.4,4.4,0.95,Acute Care Hospitals,For-profit,1.0,High cost / High readmissions
+100284,KERALTY HOSPITAL,FL,MIAMI-DADE,20.1,1266.0,Not Available,1.39,4.7,0.93,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+050776,COLLEGE MEDICAL CENTER,CA,LOS ANGELES,17.1,728.0,Not Available,1.36,3.7,0.92,Acute Care Hospitals,For-profit,3.0,High cost / High readmissions
+050771,COAST PLAZA HOSPITAL,CA,LOS ANGELES,16.3,873.0,Not Available,1.35,4.8,0.9,Acute Care Hospitals,For-profit,1.0,High cost / High readmissions
+050735,WHITTIER HOSPITAL MEDICAL CENTER,CA,LOS ANGELES,17.6,1444.0,Not Available,1.34,4.9,0.88,Acute Care Hospitals,For-profit,4.0,High cost / High readmissions
+290012,SAINT ROSE DOMINICAN HOSPITALS - ROSE DE LIMA,NV,CLARK,16.5,83.0,Not Available,1.33,3.5,,Acute Care Hospitals,Non-profit,,High cost / High readmissions
+180154,"PINEVILLE COMMUNITY HEALTH CENTER, INC",KY,BELL,16.9,91.0,Not Available,1.33,4.6,,Acute Care Hospitals,Non-profit,1.0,High cost / High readmissions
+190086,NORTHERN LOUISIANA MEDICAL CENTER,LA,LINCOLN,17.7,1033.0,Not Available,1.32,5.0,1.02,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+010158,RUSSELLVILLE HOSPITAL,AL,FRANKLIN,18.7,307.0,Not Available,1.31,5.5,0.99,Acute Care Hospitals,For-profit,4.0,High cost / High readmissions
+050763,L A DOWNTOWN MEDICAL CENTER,CA,LOS ANGELES,23.6,245.0,Not Available,1.29,3.2,0.83,Acute Care Hospitals,For-profit,3.0,High cost / High readmissions
+310083,CAREWELL HEALTH MEDICAL CENTER,NJ,ESSEX,16.6,760.0,Not Available,1.29,4.2,1.09,Acute Care Hospitals,For-profit,1.0,High cost / High readmissions
+190164,BYRD REGIONAL HOSPITAL,LA,VERNON,17.7,508.0,Not Available,1.26,4.5,0.93,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+100050,LARKIN COMMUNITY HOSPITAL PALM SPRINGS CAMPUS,FL,MIAMI-DADE,18.3,2239.0,Not Available,1.26,4.5,1.1,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+050158,ENCINO HOSPITAL MEDICAL CENTER,CA,LOS ANGELES,17.3,772.0,Not Available,1.26,3.3,0.92,Acute Care Hospitals,For-profit,3.0,High cost / High readmissions
+330006,ST JOSEPH'S MEDICAL CENTER,NY,WESTCHESTER,18.4,852.0,Not Available,1.26,4.6,0.9,Acute Care Hospitals,Non-profit,1.0,High cost / High readmissions
+050526,HUNTINGTON BEACH HOSPITAL,CA,ORANGE,17.2,1011.0,Not Available,1.25,3.7,0.92,Acute Care Hospitals,For-profit,1.0,High cost / High readmissions
+330193,FLUSHING HOSPITAL MEDICAL CENTER,NY,QUEENS,16.6,2299.0,Not Available,1.25,3.7,0.98,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+050744,ANAHEIM GLOBAL MEDICAL CENTER,CA,ORANGE,16.6,186.0,Not Available,1.24,4.5,1.18,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+250168,UNIVERSITY OF MISSISSIPPI MEDICAL CENTER- GRENADA,MS,GRENADA,16.4,618.0,Not Available,1.23,5.2,1.03,Acute Care Hospitals,Government,1.0,High cost / High readmissions
+450597,CUERO REGIONAL HOSPITAL,TX,DE WITT,16.3,142.0,Not Available,1.23,4.0,0.98,Acute Care Hospitals,Government,4.0,High cost / High readmissions
+050426,WEST ANAHEIM MEDICAL CENTER,CA,ORANGE,17.5,3390.0,Not Available,1.23,4.3,0.86,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+190090,WINN PARISH MEDICAL CENTER,LA,WINN,16.4,165.0,Not Available,1.23,5.4,,Acute Care Hospitals,For-profit,,High cost / High readmissions
+190099,AVOYELLES HOSPITAL,LA,AVOYELLES,18.5,272.0,Not Available,1.22,5.1,1.02,Acute Care Hospitals,For-profit,1.0,High cost / High readmissions
+450023,CITIZENS MEDICAL CENTER,TX,VICTORIA,16.4,3341.0,Not Available,1.22,4.3,0.88,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+180046,BOURBON COMMUNITY HOSPITAL,KY,BOURBON,16.9,192.0,Not Available,1.22,4.2,0.99,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+450641,NOCONA GENERAL HOSPITAL,TX,MONTAGUE,16.4,182.0,Not Available,1.22,5.3,,Acute Care Hospitals,Government,1.0,High cost / High readmissions
+450653,SHANNON MEDICAL CENTER,TX,HOWARD,16.3,210.0,Not Available,1.21,5.1,,Acute Care Hospitals,For-profit,,High cost / High readmissions
+050132,SAN GABRIEL VALLEY MEDICAL CENTER,CA,LOS ANGELES,17.8,2165.0,Not Available,1.21,3.9,0.84,Acute Care Hospitals,For-profit,4.0,High cost / High readmissions
+330086,MONTEFIORE MOUNT VERNON HOSPITAL,NY,WESTCHESTER,17.5,991.0,Not Available,1.21,4.2,0.98,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+310016,HEIGHTS UNIVERSITY HOSPITAL,NJ,HUDSON,17.3,805.0,Not Available,1.2,3.8,0.96,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+440008,HENDERSON COUNTY COMMUNITY HOSPITAL,TN,HENDERSON,17.7,466.0,Not Available,1.2,8.4,0.96,Acute Care Hospitals,For-profit,,High cost / High readmissions
+310092,CAPITAL HEALTH REGIONAL MEDICAL CENTER,NJ,MERCER,16.6,2926.0,Not Available,1.2,4.7,1.18,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+450092,FORT DUNCAN MEDICAL CENTER,TX,MAVERICK,16.4,1088.0,Not Available,1.2,4.7,0.89,Acute Care Hospitals,For-profit,3.0,High cost / High readmissions
+050517,VICTOR VALLEY GLOBAL MEDICAL CENTER,CA,SAN BERNARDINO,18.0,1116.0,Not Available,1.2,4.9,1.1,Acute Care Hospitals,Non-profit,1.0,High cost / High readmissions
+670102,"AD HOSPITAL EAST, LLC",TX,HARRIS,16.6,180.0,Not Available,1.2,3.9,0.98,Acute Care Hospitals,For-profit,,High cost / High readmissions
+050641,EAST LOS ANGELES DOCTORS HOSPITAL,CA,LOS ANGELES,19.0,453.0,Not Available,1.19,5.0,0.97,Acute Care Hospitals,For-profit,1.0,High cost / High readmissions
+050755,SHERMAN OAKS HOSPITAL,CA,LOS ANGELES,17.7,2209.0,Not Available,1.19,3.5,0.72,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+310058,BERGEN NEW BRIDGE MEDICAL CENTER,NJ,BERGEN,16.6,326.0,Not Available,1.19,3.5,0.95,Acute Care Hospitals,Non-profit,,High cost / High readmissions
+190140,FRANKLIN MEDICAL CENTER,LA,FRANKLIN,16.7,326.0,Not Available,1.18,5.1,0.98,Acute Care Hospitals,Government,,High cost / High readmissions
+050382,EMANATE HEALTH INTER-COMMUNITY HOSPITAL,CA,LOS ANGELES,17.8,6125.0,Not Available,1.18,5.1,1.11,Acute Care Hospitals,For-profit,1.0,High cost / High readmissions
+040078,NATIONAL PARK MEDICAL CENTER,AR,GARLAND,18.0,2168.0,Not Available,1.18,5.4,0.95,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+050471,PIH HEALTH GOOD SAMARITAN HOSPITAL,CA,LOS ANGELES,18.2,3491.0,Not Available,1.18,3.6,1.03,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+050063,HOLLYWOOD PRESBYTERIAN MEDICAL CENTER,CA,LOS ANGELES,17.0,2599.0,Not Available,1.18,3.9,0.83,Acute Care Hospitals,For-profit,3.0,High cost / High readmissions
+290003,SUNRISE HOSPITAL AND MEDICAL CENTER,NV,CLARK,17.4,10038.0,Not Available,1.18,3.9,1.18,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+050281,ALHAMBRA HOSPITAL MEDICAL CENTER,CA,LOS ANGELES,16.8,1803.0,Not Available,1.18,4.2,1.0,Acute Care Hospitals,For-profit,4.0,High cost / High readmissions
+450010,UNITED REGIONAL HEALTH CARE SYSTEM,TX,WICHITA,16.8,6743.0,Not Available,1.18,4.3,1.4,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+050580,LA PALMA INTERCOMMUNITY HOSPITAL,CA,ORANGE,18.5,1473.0,Not Available,1.18,3.5,0.88,Acute Care Hospitals,For-profit,3.0,High cost / High readmissions
+310025,CAREPOINT HEALTH - BAYONNE MEDICAL CENTER,NJ,HUDSON,17.5,1429.0,Not Available,1.18,4.1,1.31,Acute Care Hospitals,Non-profit,1.0,High cost / High readmissions
+390137,WILKES-BARRE GENERAL HOSPITAL,PA,LUZERNE,17.3,4206.0,Not Available,1.18,4.5,1.08,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+140083,LORETTO HOSPITAL,IL,COOK,17.0,135.0,Not Available,1.18,3.7,0.96,Acute Care Hospitals,Non-profit,,High cost / High readmissions
+140251,COMMUNITY FIRST MEDICAL CENTER,IL,COOK,17.6,1159.0,Not Available,1.18,4.1,1.2,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+190167,MERCY REGIONAL MEDICAL CENTER,LA,EVANGELINE,16.8,543.0,Not Available,1.18,5.7,0.98,Acute Care Hospitals,For-profit,3.0,High cost / High readmissions
+110092,DODGE COUNTY HOSPITAL,GA,DODGE,17.4,310.0,Not Available,1.17,4.6,1.2,Acute Care Hospitals,Government,,High cost / High readmissions
+100183,CORAL GABLES HOSPITAL,FL,MIAMI-DADE,16.7,1351.0,Not Available,1.17,4.3,0.93,Acute Care Hospitals,For-profit,3.0,High cost / High readmissions
+310040,CAREPOINT HEALTH-HOBOKEN UNIVERSITY MEDICAL CENTER,NJ,HUDSON,17.4,704.0,Not Available,1.17,4.0,1.27,Acute Care Hospitals,Non-profit,1.0,High cost / High readmissions
+190111,"WILLIS KNIGHTON MEDICAL CENTER, INC",LA,CADDO,17.1,12616.0,Not Available,1.17,5.5,0.87,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+450235,MEMORIAL HOSPITAL,TX,GONZALES,16.3,164.0,Not Available,1.17,5.1,0.99,Acute Care Hospitals,Government,,High cost / High readmissions
+100053,HIALEAH HOSPITAL,FL,MIAMI-DADE,17.1,2372.0,Not Available,1.17,5.1,1.05,Acute Care Hospitals,For-profit,3.0,High cost / High readmissions
+050230,GARDEN GROVE HOSPITAL & MEDICAL CENTER,CA,ORANGE,17.4,1436.0,Not Available,1.17,3.8,0.99,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+250084,MERIT HEALTH NATCHEZ,MS,ADAMS,17.1,816.0,Not Available,1.17,4.7,0.97,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+250019,MEMORIAL HOSPITAL AT GULFPORT,MS,HARRISON,17.9,6675.0,Not Available,1.16,5.1,1.13,Acute Care Hospitals,Government,3.0,High cost / High readmissions
+050089,COMMUNITY HOSPITAL OF SAN BERNARDINO,CA,SAN BERNARDINO,16.8,849.0,Not Available,1.16,3.5,1.14,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+330395,ST JOHN'S EPISCOPAL HOSPITAL AT SOUTH SHORE,NY,QUEENS,21.1,2775.0,Not Available,1.16,5.3,1.33,Acute Care Hospitals,Non-profit,1.0,High cost / High readmissions
+190098,OCHSNER LSU HEALTH SHREVEPORT,LA,CADDO,18.4,3075.0,Not Available,1.16,4.2,1.05,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+450147,DE TAR HOSPITAL NAVARRO,TX,VICTORIA,16.6,2793.0,Not Available,1.16,4.2,0.82,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+190014,OCHSNER ST MARY,LA,ST. MARY,16.4,487.0,Not Available,1.16,4.9,0.96,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+050597,EMANATE HEALTH FOOTHILL PRESBYTERIAN HOSPITAL,CA,LOS ANGELES,16.9,2301.0,Not Available,1.16,4.7,1.03,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+040069,GREAT RIVER MEDICAL CENTER,AR,MISSISSIPPI,17.7,199.0,Not Available,1.16,6.0,0.99,Acute Care Hospitals,Government,2.0,High cost / High readmissions
+190318,ACADIAN MEDICAL CENTER,LA,ST. LANDRY,17.3,403.0,Not Available,1.16,4.8,0.96,Acute Care Hospitals,For-profit,3.0,High cost / High readmissions
+450686,UNIVERSITY MEDICAL CENTER,TX,LUBBOCK,16.3,5093.0,Not Available,1.16,3.8,0.96,Acute Care Hospitals,Government,2.0,High cost / High readmissions
+360172,MERCY REGIONAL MEDICAL CENTER,OH,LORAIN,16.3,3047.0,Not Available,1.16,3.9,1.07,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+370106,INTEGRIS SOUTHWEST MEDICAL CENTER,OK,OKLAHOMA,18.0,3758.0,Not Available,1.16,4.6,0.91,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+100224,UNIVERSITY HOSPITAL AND MEDICAL CENTER,FL,BROWARD,17.9,4033.0,Not Available,1.16,3.8,0.82,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+050126,VALLEY PRESBYTERIAN HOSPITAL,CA,LOS ANGELES,16.5,1942.0,Not Available,1.16,4.4,1.05,Acute Care Hospitals,Non-profit,1.0,High cost / High readmissions
+050737,GARFIELD MEDICAL CENTER,CA,LOS ANGELES,19.7,2829.0,Not Available,1.16,4.6,1.01,Acute Care Hospitals,For-profit,1.0,High cost / High readmissions
+050581,UCI HEALTH-LAKEWOOD,CA,LOS ANGELES,16.8,3243.0,Not Available,1.16,3.5,1.05,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+450469,WILSON N JONES REGIONAL MEDICAL CENTER,TX,GRAYSON,17.0,653.0,Not Available,1.15,4.6,1.05,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+190015,NORTH OAKS MEDICAL CENTER,LA,TANGIPAHOA,16.4,4711.0,Not Available,1.15,5.1,1.51,Acute Care Hospitals,Government,2.0,High cost / High readmissions
+450222,HCA HOUSTON HEALTHCARE CONROE,TX,MONTGOMERY,18.6,4755.0,Not Available,1.15,4.2,1.06,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+310084,MONMOUTH MEDICAL CENTER-SOUTHERN CAMPUS,NJ,OCEAN,18.0,1969.0,Not Available,1.15,3.2,1.06,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+330019,"NEW YORK COMMUNITY HOSPITAL OF BROOKLYN, INC.",NY,KINGS,18.4,3381.0,Not Available,1.15,4.6,1.09,Acute Care Hospitals,Non-profit,1.0,High cost / High readmissions
+250082,DELTA HEALTH SYSTEM - THE MEDICAL CENTER,MS,WASHINGTON,16.8,1020.0,Not Available,1.14,7.8,1.09,Acute Care Hospitals,Government,1.0,High cost / High readmissions
+310009,CLARA MAASS MEDICAL CENTER,NJ,ESSEX,17.4,4432.0,Not Available,1.14,3.5,0.88,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+290005,NORTH VISTA HOSPITAL,NV,CLARK,19.0,1059.0,Not Available,1.14,4.4,0.93,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+190144,MINDEN MEDICAL CENTER,LA,WEBSTER,17.4,632.0,Not Available,1.14,5.0,0.96,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+100029,NORTH SHORE MEDICAL CENTER,FL,MIAMI-DADE,18.3,3332.0,Not Available,1.14,4.9,0.86,Acute Care Hospitals,For-profit,1.0,High cost / High readmissions
+440152,REGIONAL ONE HEALTH,TN,SHELBY,16.5,1587.0,Not Available,1.14,4.5,1.29,Acute Care Hospitals,Government,1.0,High cost / High readmissions
+330208,ST JOHN'S RIVERSIDE HOSPITAL,NY,WESTCHESTER,17.7,3245.0,Not Available,1.14,4.5,0.89,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+330181,NORTHWELL HOSPITAL GLEN COVE,NY,NASSAU,16.5,2142.0,Not Available,1.14,3.3,0.81,Acute Care Hospitals,Non-profit,5.0,High cost / High readmissions
+440072,DYERSBURG REGIONAL MEDICAL CENTER,TN,DYER,16.3,1014.0,Not Available,1.13,4.5,0.9,Acute Care Hospitals,For-profit,4.0,High cost / High readmissions
+510093,MON HEALTH MARION,WV,MARION,18.1,111.0,Not Available,1.13,3.9,,Acute Care Hospitals,Non-profit,,High cost / High readmissions
+450694,EL CAMPO MEMORIAL HOSPITAL,TX,WHARTON,17.3,346.0,Not Available,1.13,4.1,,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+450674,"WOMANS HOSPITAL OF TEXAS,THE",TX,HARRIS,16.5,66.0,Not Available,1.13,3.8,0.96,Acute Care Hospitals,For-profit,4.0,High cost / High readmissions
+530034,SUMMIT MEDICAL CENTER,WY,NATRONA,16.3,37.0,Not Available,1.13,3.9,0.97,Acute Care Hospitals,Other,,High cost / High readmissions
+670023,METHODIST MANSFIELD MEDICAL CENTER,TX,TARRANT,16.3,5182.0,Not Available,1.13,3.8,0.83,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+140068,ROSELAND COMMUNITY HOSPITAL,IL,COOK,17.5,382.0,Not Available,1.13,5.4,1.39,Acute Care Hospitals,Non-profit,1.0,High cost / High readmissions
+290021,VALLEY HOSPITAL MEDICAL CENTER,NV,CLARK,18.4,4505.0,Not Available,1.13,4.5,1.09,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+450347,HUNTSVILLE MEMORIAL HOSPITAL,TX,WALKER,16.5,1220.0,Not Available,1.13,4.5,0.97,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+180141,UNIVERSITY OF LOUISVILLE HOSPITAL,KY,JEFFERSON,17.8,3296.0,Not Available,1.13,4.0,1.19,Acute Care Hospitals,Non-profit,1.0,High cost / High readmissions
+050684,MENIFEE GLOBAL MEDICAL CENTER,CA,RIVERSIDE,20.0,643.0,Not Available,1.13,4.7,0.97,Acute Care Hospitals,For-profit,,High cost / High readmissions
+050543,COLLEGE HOSPITAL COSTA MESA,CA,ORANGE,16.9,41.0,Not Available,1.13,3.6,,Acute Care Hospitals,For-profit,,High cost / High readmissions
+310041,COMMUNITY MEDICAL CENTER,NJ,OCEAN,17.4,11725.0,Not Available,1.13,3.4,0.75,Acute Care Hospitals,Non-profit,1.0,High cost / High readmissions
+100181,LARKIN COMMUNITY HOSPITAL,FL,MIAMI-DADE,19.0,724.0,Not Available,1.13,4.2,0.9,Acute Care Hospitals,For-profit,1.0,High cost / High readmissions
+190011,OCHSNER LSU HEALTH MONROE,LA,OUACHITA,17.2,875.0,Not Available,1.12,4.0,0.94,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+050022,RIVERSIDE COMMUNITY HOSPITAL,CA,RIVERSIDE,16.9,8764.0,Not Available,1.12,3.1,1.06,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+450730,CARROLLTON REGIONAL MEDICAL CENTER,TX,DENTON,17.2,1081.0,Not Available,1.12,4.1,0.88,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+140082,LOUIS A WEISS MEMORIAL HOSPITAL,IL,COOK,16.5,885.0,Not Available,1.12,4.5,1.21,Acute Care Hospitals,For-profit,1.0,High cost / High readmissions
+040002,JOHNSON REGIONAL MEDICAL CENTER,AR,JOHNSON,17.0,436.0,Not Available,1.12,5.6,0.98,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+450670,HCA HOUSTON HEALTHCARE TOMBALL,TX,HARRIS,17.5,3096.0,Not Available,1.12,3.8,1.08,Acute Care Hospitals,For-profit,3.0,High cost / High readmissions
+030022,VALLEYWISE HEALTH MEDICAL CENTER,AZ,MARICOPA,17.1,1346.0,Not Available,1.12,3.6,1.21,Acute Care Hospitals,Government,1.0,High cost / High readmissions
+140117,AMITA HEALTH RESURRECTION MEDICAL CENTER,IL,COOK,17.0,4696.0,Not Available,1.12,3.7,0.97,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+390073,UPMC ALTOONA,PA,BLAIR,16.4,6807.0,Not Available,1.12,3.3,0.85,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+390037,HERITAGE VALLEY SEWICKLEY,PA,ALLEGHENY,16.4,2417.0,Not Available,1.12,4.4,0.89,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+330332,CHSLI ST JOSEPH HOSPITAL,NY,NASSAU,16.4,3851.0,Not Available,1.12,3.5,0.86,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+040039,ARKANSAS METHODIST MEDICAL CENTER,AR,GREENE,18.2,967.0,Not Available,1.12,5.2,0.95,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+050115,PALOMAR HEALTH DOWNTOWN CAMPUS,CA,SAN DIEGO,17.2,6965.0,Not Available,1.12,3.9,1.16,Acute Care Hospitals,Government,3.0,High cost / High readmissions
+290053,SAINT ROSE DOMINICAN HOSPITALS - SAN MARTIN CAMPUS,NV,CLARK,17.3,2968.0,Not Available,1.12,4.2,1.0,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+050002,ST ROSE HOSPITAL,CA,ALAMEDA,16.7,878.0,Not Available,1.12,4.2,1.03,Acute Care Hospitals,Non-profit,1.0,High cost / High readmissions
+450024,UNIVERSITY MEDICAL CENTER OF EL PASO,TX,EL PASO,17.3,4536.0,Not Available,1.12,4.7,1.11,Acute Care Hospitals,Other,3.0,High cost / High readmissions
+450651,MEDICAL CITY PLANO,TX,COLLIN,17.6,9605.0,Not Available,1.11,3.4,0.87,Acute Care Hospitals,For-profit,3.0,High cost / High readmissions
+140294,DEACONESS ILLINOIS CROSSROADS,IL,JEFFERSON,16.4,278.0,Not Available,1.11,4.4,0.96,Acute Care Hospitals,For-profit,,High cost / High readmissions
+040026,CHI ST. VINCENT HOSPITAL HOT SPRINGS,AR,GARLAND,17.0,6164.0,Not Available,1.11,4.7,1.01,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+670098,RESOLUTE HEALTH HOSPITAL,TX,COMAL,17.4,2321.0,Not Available,1.11,3.2,0.9,Acute Care Hospitals,For-profit,4.0,High cost / High readmissions
+330056,BROOKLYN HOSPITAL CENTER - DOWNTOWN CAMPUS,NY,KINGS,19.0,2979.0,Not Available,1.11,3.6,1.08,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+310119,THE UNIVERSITY HOSPITAL,NJ,ESSEX,16.8,2764.0,Not Available,1.11,3.5,0.94,Acute Care Hospitals,Government,1.0,High cost / High readmissions
+310118,HUDSON REGIONAL HOSPITAL,NJ,HUDSON,17.7,722.0,Not Available,1.11,3.9,1.24,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+190007,NATCHITOCHES REGIONAL MEDICAL CENTER,LA,NATCHITOCHES,16.5,567.0,Not Available,1.11,5.5,0.94,Acute Care Hospitals,Government,4.0,High cost / High readmissions
+250117,HIGHLAND COMMUNITY  HOSPITAL,MS,PEARL RIVER,17.8,463.0,Not Available,1.11,4.6,0.96,Acute Care Hospitals,Government,1.0,High cost / High readmissions
+310002,NEWARK BETH ISRAEL MEDICAL CENTER,NJ,ESSEX,17.4,3353.0,Not Available,1.11,3.1,1.18,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+050104,SAINT FRANCIS MEDICAL CENTER,CA,LOS ANGELES,17.6,2946.0,Not Available,1.11,3.6,0.87,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+050058,GLENDALE MEM HOSPITAL & HLTH CENTER,CA,LOS ANGELES,17.2,2706.0,Not Available,1.11,3.2,0.91,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+100086,BROWARD HEALTH NORTH,FL,BROWARD,18.5,5184.0,Not Available,1.11,3.9,1.02,Acute Care Hospitals,Government,3.0,High cost / High readmissions
+390004,PENN STATE HEALTH HOLY SPIRIT MEDICAL CENTER,PA,CUMBERLAND,16.9,5768.0,Not Available,1.11,3.3,1.0,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+310027,TRINITAS REGIONAL MEDICAL CENTER,NJ,UNION,18.1,2367.0,Not Available,1.11,3.9,0.96,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+440033,LAFOLLETTE MEDICAL CENTER,TN,CAMPBELL,17.8,817.0,Not Available,1.11,4.4,0.97,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+450097,HCA HOUSTON HEALTHCARE SOUTHEAST,TX,HARRIS,17.5,3895.0,Not Available,1.11,3.6,0.93,Acute Care Hospitals,For-profit,3.0,High cost / High readmissions
+100032,ORLANDO HEALTH BAYFRONT HOSPITAL,FL,PINELLAS,17.6,4690.0,Not Available,1.11,3.6,0.95,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+450108,CONNALLY MEMORIAL MEDICAL CENTER,TX,WILSON,16.3,201.0,Not Available,1.11,5.4,0.98,Acute Care Hospitals,Government,3.0,High cost / High readmissions
+450132,MEDICAL CENTER HOSPITAL,TX,ECTOR,16.3,4311.0,Not Available,1.11,4.1,1.37,Acute Care Hospitals,Government,3.0,High cost / High readmissions
+450518,THE MEDICAL CENTER OF SOUTHEAST TEXAS,TX,JEFFERSON,16.4,1127.0,Not Available,1.11,4.4,0.91,Acute Care Hospitals,Other,3.0,High cost / High readmissions
+050782,CASA COLINA HOSPITAL,CA,LOS ANGELES,16.7,328.0,Not Available,1.11,4.0,1.05,Acute Care Hospitals,Non-profit,,High cost / High readmissions
+100022,JACKSON HEALTH SYSTEM,FL,MIAMI-DADE,18.2,17051.0,Not Available,1.11,4.4,1.19,Acute Care Hospitals,Government,1.0,High cost / High readmissions
+390336,PENN STATE HEALTH HAMPDEN MEDICAL CENTER,PA,CUMBERLAND,17.3,2407.0,Not Available,1.1,3.0,0.89,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+010019,HELEN KELLER HOSPITAL,AL,COLBERT,17.2,2303.0,Not Available,1.1,5.2,0.93,Acute Care Hospitals,Government,2.0,High cost / High readmissions
+450775,HCA HOUSTON HEALTHCARE KINGWOOD,TX,HARRIS,17.6,12728.0,Not Available,1.1,3.4,0.69,Acute Care Hospitals,For-profit,3.0,High cost / High readmissions
+330234,WESTCHESTER MEDICAL CENTER,NY,WESTCHESTER,17.0,7285.0,Not Available,1.1,3.5,1.46,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+330043,NS/LIJ HS SOUTHSIDE HOSPITAL,NY,SUFFOLK,17.0,8273.0,Not Available,1.1,3.3,1.07,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+450669,MEDICAL CITY LEWISVILLE,TX,DENTON,17.0,2151.0,Not Available,1.1,3.9,0.84,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+450747,PALESTINE REGIONAL MEDICAL CENTER,TX,ANDERSON,17.0,906.0,Not Available,1.1,5.2,1.04,Acute Care Hospitals,For-profit,1.0,High cost / High readmissions
+440018,SYCAMORE SHOALS HOSPITAL,TN,CARTER,16.4,1497.0,Not Available,1.1,3.9,0.92,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+150125,COMMUNITY HOSPITAL,IN,LAKE,16.3,8237.0,Not Available,1.1,3.1,0.88,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+370225,"SUMMIT MEDICAL CENTER, LLC",OK,OKLAHOMA,16.3,43.0,Not Available,1.1,4.0,0.97,Acute Care Hospitals,Other,,High cost / High readmissions
+310057,VIRTUA MOUNT HOLLY HOSPITAL,NJ,BURLINGTON,16.9,5405.0,Not Available,1.1,4.7,0.96,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+390101,UPMC MEMORIAL,PA,YORK,16.4,2993.0,Not Available,1.1,3.8,1.2,Acute Care Hospitals,Government,4.0,High cost / High readmissions
+310019,ST JOSEPH'S UNIVERSITY MEDICAL CENTER INC,NJ,PASSAIC,17.1,6362.0,Not Available,1.1,3.4,1.0,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+330199,METROPOLITAN HOSPITAL CENTER,NY,NEW YORK,16.8,923.0,Not Available,1.1,3.4,0.93,Acute Care Hospitals,Government,3.0,High cost / High readmissions
+110124,WAYNE MEMORIAL HOSPITAL,GA,WAYNE,17.1,673.0,Not Available,1.1,5.0,0.98,Acute Care Hospitals,Government,3.0,High cost / High readmissions
+190190,"CALDWELL MEMORIAL HOSPITAL, INC",LA,CALDWELL,17.2,102.0,Not Available,1.1,4.1,,Acute Care Hospitals,For-profit,,High cost / High readmissions
+040071,JEFFERSON REGIONAL MEDICAL CENTER,AR,JEFFERSON,18.2,2763.0,Not Available,1.1,6.4,1.0,Acute Care Hospitals,Non-profit,1.0,High cost / High readmissions
+050103,ADVENTIST HEALTH WHITE MEMORIAL,CA,LOS ANGELES,16.7,4117.0,Not Available,1.1,4.1,0.87,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+040088,SOUTH ARKANSAS REGIONAL HOSPITAL LLC,AR,UNION,16.7,1035.0,Not Available,1.1,6.2,0.89,Acute Care Hospitals,For-profit,3.0,High cost / High readmissions
+050468,MEMORIAL HOSPITAL OF GARDENA,CA,LOS ANGELES,19.1,1380.0,Not Available,1.1,4.9,0.87,Acute Care Hospitals,For-profit,1.0,High cost / High readmissions
+450587,HENDRICK MEDICAL CENTER BROWNWOOD,TX,BROWN,16.4,1769.0,Not Available,1.1,5.4,0.81,Acute Care Hospitals,Non-profit,1.0,High cost / High readmissions
+190039,WEST JEFFERSON MEDICAL CENTER,LA,JEFFERSON,16.9,3823.0,Not Available,1.1,4.0,0.82,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+450102,CHRISTUS MOTHER FRANCES HOSPITAL,TX,SMITH,17.0,13721.0,Not Available,1.1,4.0,0.9,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+290041,SUMMERLIN HOSPITAL MEDICAL CENTER,NV,CLARK,18.2,6277.0,Not Available,1.1,3.8,0.88,Acute Care Hospitals,For-profit,3.0,High cost / High readmissions
+190218,SABINE MEDICAL CENTER,LA,SABINE,16.6,157.0,Not Available,1.09,6.0,,Acute Care Hospitals,For-profit,,High cost / High readmissions
+450869,DOCTORS HOSPITAL AT RENAISSANCE,TX,HIDALGO,16.6,5658.0,Not Available,1.09,3.8,1.02,Acute Care Hospitals,Other,3.0,High cost / High readmissions
+670260,TEXAS HEALTH HOSPITAL FRISCO,TX,DENTON,16.4,1908.0,Not Available,1.09,3.5,0.9,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+670075,ST LUKE'S HOSPITAL AT THE VINTAGE,TX,HARRIS,16.7,2299.0,Not Available,1.09,3.2,0.89,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+450672,MEDICAL CITY FORT WORTH,TX,TARRANT,18.5,5273.0,Not Available,1.09,4.1,0.9,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+450876,LUBBOCK HEART HOSPITAL LP,TX,LUBBOCK,16.4,749.0,Not Available,1.09,4.8,1.25,Acute Care Hospitals,Government,2.0,High cost / High readmissions
+330027,NASSAU UNIVERSITY MEDICAL CENTER,NY,NASSAU,19.6,2809.0,Not Available,1.09,3.3,1.18,Acute Care Hospitals,Government,1.0,High cost / High readmissions
+150009,NORTON CLARK HOSPITAL,IN,CLARK,16.8,2775.0,Not Available,1.09,4.2,1.04,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+140184,HEARTLAND REGIONAL MEDICAL CENTER,IL,WILLIAMSON,17.3,1384.0,Not Available,1.09,4.9,1.26,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+140186,RIVERSIDE MEDICAL CENTER,IL,KANKAKEE,16.3,3335.0,Not Available,1.09,5.4,1.06,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+370083,PUSHMATAHA COUNTY TOWN OF ANTLERS HOSPITAL,OK,PUSHMATAHA,16.4,167.0,Not Available,1.09,4.7,,Acute Care Hospitals,Government,3.0,High cost / High readmissions
+100246,HCA FLORIDA LAWNWOOD HOSPITAL,FL,ST. LUCIE,18.5,8638.0,Not Available,1.09,4.0,0.97,Acute Care Hospitals,For-profit,1.0,High cost / High readmissions
+100200,BROWARD HEALTH IMPERIAL POINT,FL,BROWARD,17.4,1551.0,Not Available,1.09,4.6,0.87,Acute Care Hospitals,Government,3.0,High cost / High readmissions
+180020,MIDDLESBORO ARH HOSPITAL,KY,BELL,16.5,345.0,Not Available,1.09,5.0,0.98,Acute Care Hospitals,Non-profit,1.0,High cost / High readmissions
+050239,GLENDALE ADVENTIST MEDICAL CENTER,CA,LOS ANGELES,17.0,6989.0,Not Available,1.09,3.3,0.89,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+450034,CHRISTUS SOUTHEAST TEXAS- ST ELIZABETH,TX,JEFFERSON,17.5,5711.0,Not Available,1.09,5.3,0.77,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+050739,CENTINELA HOSPITAL MEDICAL CENTER,CA,LOS ANGELES,21.1,5122.0,Not Available,1.09,3.8,0.93,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+050481,UCLA WEST VALLEY MEDICAL CENTER,CA,LOS ANGELES,17.0,3723.0,Not Available,1.09,3.4,1.33,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+040114,BAPTIST HEALTH MEDICAL CENTER-LITTLE ROCK,AR,PULASKI,17.0,9278.0,Not Available,1.09,4.4,0.81,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+190044,ACADIA GENERAL HOSPITAL,LA,ACADIA,16.9,953.0,Not Available,1.09,5.2,0.9,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+260027,RESEARCH MEDICAL CENTER,MO,JACKSON,17.3,4691.0,Not Available,1.09,3.8,0.95,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+050390,HEMET GLOBAL MEDICAL CENTER,CA,RIVERSIDE,17.3,2757.0,Not Available,1.09,5.1,0.93,Acute Care Hospitals,For-profit,1.0,High cost / High readmissions
+290047,SOUTHERN HILLS HOSPITAL AND MEDICAL CENTER,NV,CLARK,17.2,4918.0,Not Available,1.09,3.2,0.79,Acute Care Hospitals,For-profit,4.0,High cost / High readmissions
+310029,VIRTUA OUR LADY OF LOURDES HOSPITAL,NJ,CAMDEN,16.7,5054.0,Not Available,1.09,4.1,0.95,Acute Care Hospitals,Government,2.0,High cost / High readmissions
+330331,PLAINVIEW HOSPITAL,NY,NASSAU,17.3,4973.0,Not Available,1.09,3.1,0.85,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+100299,LAKEWOOD RANCH MEDICAL CENTER,FL,MANATEE,16.9,4169.0,Not Available,1.09,3.9,0.77,Acute Care Hospitals,For-profit,4.0,High cost / High readmissions
+190053,OCHSNER AMERICAN LEGION HOSPITAL,LA,JEFFRSON DAVIS,16.5,804.0,Not Available,1.09,5.4,1.37,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+310070,SAINT PETER'S UNIVERSITY HOSPITAL,NJ,MIDDLESEX,17.9,2801.0,Not Available,1.09,3.9,1.12,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+390180,CROZER CHESTER MEDICAL CENTER,PA,DELAWARE,17.8,2587.0,Not Available,1.09,4.1,1.44,Acute Care Hospitals,Non-profit,1.0,High cost / High readmissions
+290054,CENTENNIAL HILLS HOSPITAL MEDICAL CENTER,NV,CLARK,17.7,6433.0,Not Available,1.08,4.2,0.94,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+050226,AHMC ANAHEIM REGIONAL MEDICAL CENTER,CA,ORANGE,17.6,1749.0,Not Available,1.08,4.2,1.02,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+290039,MOUNTAINVIEW HOSPITAL,NV,CLARK,17.0,9679.0,Not Available,1.08,3.3,0.99,Acute Care Hospitals,For-profit,4.0,High cost / High readmissions
+220095,HEYWOOD HOSPITAL -,MA,WORCESTER,16.8,1476.0,Not Available,1.08,4.3,0.92,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+190125,FMOL HEALTH ST FRANCIS,LA,OUACHITA,16.9,5973.0,Not Available,1.08,3.7,1.09,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+100026,ASCENSION SACRED HEART BAY,FL,BAY,17.1,3436.0,Not Available,1.08,4.1,1.04,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+450403,MEDICAL CENTER OF MCKINNEY,TX,COLLIN,17.9,4739.0,Not Available,1.08,3.6,0.85,Acute Care Hospitals,For-profit,3.0,High cost / High readmissions
+060034,HCA-HEALTHONE DBA SWEDISH MEDICAL CENTER,CO,ARAPAHOE,16.4,6988.0,Not Available,1.08,3.9,1.19,Acute Care Hospitals,For-profit,4.0,High cost / High readmissions
+450508,NACOGDOCHES MEMORIAL HOSPITAL,TX,NACOGDOCHES,17.1,752.0,Not Available,1.08,4.6,1.0,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+450389,UT HEALTH EAST TEXAS ATHENS HOSPITAL,TX,HENDERSON,17.1,2019.0,Not Available,1.08,4.7,0.92,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+450203,MEDICAL CITY WEATHERFORD,TX,PARKER,17.1,2985.0,Not Available,1.08,4.7,0.86,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+290007,UNIVERSITY MEDICAL CENTER,NV,CLARK,17.8,5345.0,Not Available,1.08,3.8,1.05,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+040154,BAPTIST HEALTH MEDICAL CENTER- CONWAY,AR,FAULKNER,16.8,1781.0,Not Available,1.08,4.6,0.86,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+390237,REGIONAL HOSPITAL OF SCRANTON,PA,LACKAWANNA,17.4,3685.0,Not Available,1.08,4.2,0.92,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+100187,PALMETTO GENERAL HOSPITAL,FL,MIAMI-DADE,17.7,4965.0,Not Available,1.08,4.6,0.98,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+100090,FLAGLER HOSPITAL,FL,ST. JOHNS,17.5,5893.0,Not Available,1.08,3.9,0.99,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+100242,HCA FLORIDA GULF COAST HOSPITAL,FL,BAY,16.5,5376.0,Not Available,1.08,4.0,0.67,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+370002,Integris Health Woodward Hospital,OK,WOODWARD,16.3,324.0,Not Available,1.08,4.3,0.95,Acute Care Hospitals,For-profit,3.0,High cost / High readmissions
+100154,SOUTH MIAMI HOSPITAL,FL,MIAMI-DADE,16.3,4971.0,Not Available,1.08,3.1,0.95,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+150102,NORTHWEST HEALTH - STARKE,IN,STARKE,16.4,170.0,Not Available,1.08,4.3,,Acute Care Hospitals,For-profit,1.0,High cost / High readmissions
+110064,PIEDMONT COLUMBUS REGIONAL MIDTOWN,GA,MUSCOGEE,17.4,4240.0,Not Available,1.08,5.3,1.51,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+310075,MONMOUTH MEDICAL CENTER,NJ,MONMOUTH,17.0,3494.0,Not Available,1.08,3.9,0.8,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+310054,HACKENSACK MERIDIAN MOUNTAINSIDE MEDICAL,NJ,ESSEX,17.4,4164.0,Not Available,1.08,4.0,0.95,Acute Care Hospitals,For-profit,4.0,High cost / High readmissions
+180124,TRISTAR GREENVIEW REGIONAL HOSPITAL,KY,WARREN,17.2,2327.0,Not Available,1.08,4.5,0.86,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+100179,HCA FLORIDA MEMORIAL HOSPITAL,FL,DUVAL,18.1,6482.0,Not Available,1.08,3.6,1.86,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+370093,O U MEDICAL CENTER,OK,OKLAHOMA,17.4,7292.0,Not Available,1.08,3.8,1.43,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+190160,GLENWOOD REGIONAL MEDICAL CENTER,LA,OUACHITA,19.4,2088.0,Not Available,1.08,4.9,1.25,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+140080,SAINT FRANCIS HOSPITAL-EVANSTON,IL,COOK,18.8,1904.0,Not Available,1.08,3.5,0.87,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+510024,MON HEALTH MEDICAL CENTER,WV,MONONGALIA,17.4,3763.0,Not Available,1.08,3.8,1.1,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+030030,ABRAZO CENTRAL CAMPUS,AZ,MARICOPA,16.6,1286.0,Not Available,1.08,3.6,0.92,Acute Care Hospitals,Other,2.0,High cost / High readmissions
+330044,WYNN HOSPITAL,NY,ONEIDA,18.7,8133.0,Not Available,1.08,5.4,1.84,Acute Care Hospitals,Non-profit,1.0,High cost / High readmissions
+320063,CARLSBAD MEDICAL CENTER,NM,EDDY,17.8,760.0,Not Available,1.08,4.9,0.95,Acute Care Hospitals,Non-profit,1.0,High cost / High readmissions
+370019,GREAT PLAINS REGIONAL MEDICAL CENTER,OK,BECKHAM,16.5,304.0,Not Available,1.08,4.2,0.93,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+510055,"CABELL HUNTINGTON HOSPITAL, INC",WV,CABELL,16.9,3489.0,Not Available,1.08,4.1,1.27,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+050091,COMMUNITY HOSPITAL OF HUNTINGTON PARK,CA,LOS ANGELES,20.2,811.0,Not Available,1.08,4.5,0.92,Acute Care Hospitals,For-profit,1.0,High cost / High readmissions
+450709,HOUSTON METHODIST CLEAR LAKE HOSPITAL,TX,HARRIS,16.7,3502.0,Not Available,1.08,2.9,0.98,Acute Care Hospitals,Non-profit,5.0,High cost / High readmissions
+450801,CHRISTUS ST MICHAEL HEALTH SYSTEM,TX,BOWIE,17.1,6444.0,Not Available,1.07,5.0,0.79,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+450638,HCA HOUSTON HEALTHCARE NORTHWEST,TX,HARRIS,17.8,3280.0,Not Available,1.07,3.2,0.92,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+250031,MERIT HEALTH RIVER REGION,MS,WARREN,17.4,1896.0,Not Available,1.07,4.9,0.96,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+230297,KARMANOS CANCER CENTER,MI,WAYNE,17.9,637.0,Not Available,1.07,3.4,1.39,Acute Care Hospitals,For-profit,3.0,High cost / High readmissions
+100248,HCA FLORIDA LARGO HOSPITAL,FL,PINELLAS,17.2,4402.0,Not Available,1.07,3.7,1.23,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+390030,SCHUYLKILL MEDICAL CENTER - SOUTH JACKSON STREET,PA,SCHUYLKILL,17.0,1921.0,Not Available,1.07,4.0,0.86,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+390090,WEST PENN HOSPITAL,PA,ALLEGHENY,16.3,2191.0,Not Available,1.07,3.2,1.23,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+330224,HEALTHALLIANCE HOSPITAL MARYS AVENUE CAMPUS,NY,ULSTER,17.7,3295.0,Not Available,1.07,4.0,1.0,Acute Care Hospitals,Non-profit,1.0,High cost / High readmissions
+140164,MEMORIAL HOSPITAL OF CARBONDALE,IL,JACKSON,17.5,3496.0,Not Available,1.07,4.4,1.33,Acute Care Hospitals,Non-profit,1.0,High cost / High readmissions
+140158,INSIGHT HOSPITAL AND MEDICAL CENTER CHICAGO,IL,COOK,17.6,656.0,Not Available,1.07,4.6,1.02,Acute Care Hospitals,Non-profit,1.0,High cost / High readmissions
+370028,"INTEGRIS BAPTIST MEDICAL CENTER, INC",OK,OKLAHOMA,16.4,10110.0,Not Available,1.07,4.3,0.91,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+360003,"UNIVERSITY OF CINCINNATI MEDICAL CENTER, LLC",OH,HAMILTON,17.7,7833.0,Not Available,1.07,3.3,0.99,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+330246,ST CHARLES HOSPITAL,NY,SUFFOLK,17.2,2357.0,Not Available,1.07,3.2,0.79,Acute Care Hospitals,Non-profit,5.0,High cost / High readmissions
+360131,ALLIANCE COMMUNITY HOSPITAL,OH,STARK,16.5,931.0,Not Available,1.07,5.0,0.97,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+140007,SAINT JOSEPH MEDICAL CENTER,IL,WILL,17.8,4403.0,Not Available,1.07,4.5,1.38,Acute Care Hospitals,Non-profit,1.0,High cost / High readmissions
+330047,ST MARY'S HEALTHCARE,NY,MONTGOMERY,17.5,1579.0,Not Available,1.07,4.3,0.92,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+150002,METHODIST HOSPITALS INC,IN,LAKE,17.3,4443.0,Not Available,1.07,4.7,1.35,Acute Care Hospitals,Non-profit,1.0,High cost / High readmissions
+150017,LUTHERAN HOSPITAL OF INDIANA,IN,ALLEN,16.7,7774.0,Not Available,1.07,3.9,0.68,Acute Care Hospitals,For-profit,3.0,High cost / High readmissions
+330196,SOUTH BROOKLYN HEALTH,NY,KINGS,17.6,4344.0,Not Available,1.07,3.4,0.99,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+330194,MAIMONIDES MEDICAL CENTER,NY,KINGS,18.6,9734.0,Not Available,1.07,3.2,1.08,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+330128,ELMHURST HOSPITAL CENTER,NY,QUEENS,17.8,3745.0,Not Available,1.07,3.3,0.99,Acute Care Hospitals,Government,2.0,High cost / High readmissions
+010040,GADSDEN REGIONAL MEDICAL CENTER,AL,ETOWAH,17.4,3153.0,Not Available,1.07,4.7,1.33,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+030011,ST JOSEPH'S HOSPITAL,AZ,PIMA,16.4,4785.0,Not Available,1.07,4.0,0.94,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+450107,LAS PALMAS MEDICAL CENTER A CAMPUS OF LPDS HEALTHC,TX,EL PASO,17.2,8645.0,Not Available,1.07,3.7,1.02,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+440175,SOUTHERN TENNESSEE REGIONAL HEALTH SYSTEM LAWRENCE,TN,LAWRENCE,16.6,688.0,Not Available,1.07,5.6,0.95,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+450011,CHI ST JOSEPH HEALTH REGIONAL HOSPITAL,TX,BRAZOS,17.5,5845.0,Not Available,1.07,3.3,0.87,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+050770,LOMA LINDA UNIVERSITY MEDICAL CENTER-MURRIETA,CA,RIVERSIDE,17.1,3904.0,Not Available,1.07,3.8,0.91,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+050024,PARADISE VALLEY HOSPITAL,CA,SAN DIEGO,17.3,1100.0,Not Available,1.07,4.0,0.88,Acute Care Hospitals,For-profit,3.0,High cost / High readmissions
+050056,ANTELOPE VALLEY HOSPITAL,CA,LOS ANGELES,18.2,4812.0,Not Available,1.07,5.9,1.06,Acute Care Hospitals,Government,1.0,High cost / High readmissions
+250138,MERIT HEALTH RIVER OAKS,MS,RANKIN,17.0,1841.0,Not Available,1.07,4.5,0.95,Acute Care Hospitals,For-profit,1.0,High cost / High readmissions
+010044,MARION REGIONAL MEDICAL CENTER,AL,MARION,16.3,200.0,Not Available,1.07,4.1,,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+220010,MERRIMACK HEALTH LAWRENCE HOSPITAL,MA,ESSEX,16.4,4313.0,Not Available,1.07,3.8,1.03,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+070003,DAY KIMBALL HOSPITAL,CT,WINDHAM,17.0,1235.0,Not Available,1.07,5.2,1.16,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+190026,RAPIDES REGIONAL MEDICAL CENTER,LA,RAPIDES,17.9,4429.0,Not Available,1.07,4.2,1.09,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+450083,UT HEALTH EAST TEXAS TYLER REGIONAL HOSPITAL,TX,SMITH,17.3,9789.0,Not Available,1.07,4.5,1.01,Acute Care Hospitals,Other,2.0,High cost / High readmissions
+440006,TRISTAR SKYLINE MEDICAL CENTER,TN,DAVIDSON,16.8,5250.0,Not Available,1.07,4.0,1.06,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+420036,MUSC HEALTH LANCASTER MEDICAL CENTER,SC,LANCASTER,17.5,2044.0,Not Available,1.07,4.0,0.85,Acute Care Hospitals,For-profit,4.0,High cost / High readmissions
+390258,ST MARY MEDICAL CENTER,PA,BUCKS,18.0,8115.0,Not Available,1.07,4.2,1.0,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+440151,SAINT THOMAS RIVER PARK HOSPITAL,TN,WARREN,17.0,698.0,Not Available,1.07,4.6,0.96,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+310044,CAPITAL HEALTH MEDICAL CENTER - HOPEWELL,NJ,MERCER,17.6,3938.0,Not Available,1.07,4.0,1.08,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+310112,BAYSHORE MEDICAL CENTER,NJ,MONMOUTH,16.3,2536.0,Not Available,1.07,3.9,0.76,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+220080,HOLY FAMILY HOSPITAL,MA,ESSEX,17.1,2437.0,Not Available,1.07,4.4,0.96,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+310038,ROBERT WOOD JOHNSON UNIVERSITY HOSPITAL,NJ,MIDDLESEX,16.5,10582.0,Not Available,1.07,2.9,1.07,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+290046,SPRING VALLEY HOSPITAL MEDICAL CENTER,NV,CLARK,17.2,5909.0,Not Available,1.07,3.7,0.95,Acute Care Hospitals,For-profit,3.0,High cost / High readmissions
+450862,ST LUKE'S THE WOODLANDS HOSPITAL,TX,MONTGOMERY,16.6,5050.0,Not Available,1.06,3.6,0.97,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+450668,SIERRA MEDICAL CENTER,TX,EL PASO,17.2,4024.0,Not Available,1.06,3.8,1.0,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+450688,DALLAS REGIONAL MEDICAL CENTER,TX,DALLAS,17.7,2162.0,Not Available,1.06,4.0,1.36,Acute Care Hospitals,For-profit,3.0,High cost / High readmissions
+050118,DOCTORS HOSPITAL OF MANTECA,CA,SAN JOAQUIN,16.5,1103.0,Not Available,1.06,3.5,0.92,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+450399,BROWNFIELD REGIONAL MEDICAL CENTER,TX,TERRY,17.0,87.0,Not Available,1.06,4.4,,Acute Care Hospitals,Government,,High cost / High readmissions
+490118,HENRICO DOCTORS' HOSPITAL,VA,HENRICO,16.4,8238.0,Not Available,1.06,4.5,0.67,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+040020,ST BERNARDS MEDICAL CENTER,AR,CRAIGHEAD,17.5,7213.0,Not Available,1.06,5.0,3.87,Acute Care Hospitals,Non-profit,1.0,High cost / High readmissions
+050099,SAN ANTONIO REGIONAL HOSPITAL,CA,SAN BERNARDINO,17.4,6099.0,Not Available,1.06,5.0,0.94,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+230301,SURGEONS CHOICE MEDICAL CENTER,MI,OAKLAND,16.3,243.0,Not Available,1.06,4.2,0.96,Acute Care Hospitals,For-profit,,High cost / High readmissions
+450617,HCA HOUSTON HEALTHCARE CLEAR LAKE,TX,HARRIS,17.2,9947.0,Not Available,1.06,3.6,1.02,Acute Care Hospitals,For-profit,4.0,High cost / High readmissions
+510046,PRINCETON COMMUNITY HOSPITAL ASSN INC,WV,MERCER,18.1,3692.0,Not Available,1.06,3.5,1.18,Acute Care Hospitals,Government,2.0,High cost / High readmissions
+260091,SSM HEALTH ST MARY'S HOSPITAL - ST LOUIS,MO,ST. LOUIS,17.0,4282.0,Not Available,1.06,3.2,1.07,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+220036,BOSTON MEDICAL CENTER-BRIGHTON,MA,SUFFOLK,17.1,2700.0,Not Available,1.06,3.5,0.66,Acute Care Hospitals,For-profit,3.0,High cost / High readmissions
+260105,SSM HEALTH SAINT LOUIS UNIVERSITY HOSPITAL,MO,ST. LOUIS CITY,17.0,5596.0,Not Available,1.06,3.1,1.2,Acute Care Hospitals,Non-profit,1.0,High cost / High readmissions
+050204,PALMDALE REGIONAL MEDICAL CENTER,CA,LOS ANGELES,16.3,2972.0,Not Available,1.06,4.3,0.88,Acute Care Hospitals,For-profit,3.0,High cost / High readmissions
+450231,BSA HOSPITAL,TX,POTTER,16.3,9870.0,Not Available,1.06,4.7,1.01,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+450196,PARIS REGIONAL MEDICAL CENTER,TX,LAMAR,18.1,3647.0,Not Available,1.06,5.2,0.73,Acute Care Hospitals,For-profit,1.0,High cost / High readmissions
+450431,ST DAVID'S MEDICAL CENTER,TX,TRAVIS,16.4,10064.0,Not Available,1.06,3.3,0.71,Acute Care Hospitals,For-profit,4.0,High cost / High readmissions
+440238,HAYWOOD COUNTY COMMUNITY HOSPITAL,TN,HAYWOOD,16.5,185.0,Not Available,1.06,5.2,,Acute Care Hospitals,For-profit,,High cost / High readmissions
+100110,HCA FLORIDA OSCEOLA HOSPITAL,FL,OSCEOLA,18.0,6307.0,Not Available,1.06,3.5,1.17,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+070029,BRISTOL HOSPITAL,CT,HARTFORD,16.5,1686.0,Not Available,1.06,4.1,1.06,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+050636,PALOMAR MEDICAL CENTER POWAY,CA,SAN DIEGO,16.4,2186.0,Not Available,1.06,3.7,0.98,Acute Care Hospitals,Government,4.0,High cost / High readmissions
+190176,EAST JEFFERSON GENERAL HOSPITAL,LA,JEFFERSON,16.8,9070.0,Not Available,1.06,5.0,1.29,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+180017,T J SAMSON COMMUNITY HOSPITAL,KY,BARREN,17.4,2034.0,Not Available,1.06,6.5,1.05,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+100039,BROWARD HEALTH MEDICAL CENTER,FL,BROWARD,18.1,5388.0,Not Available,1.06,4.4,0.91,Acute Care Hospitals,Government,3.0,High cost / High readmissions
+100131,HCA FLORIDA AVENTURA HOSPITAL,FL,MIAMI-DADE,18.0,7438.0,Not Available,1.06,3.4,0.95,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+390204,NAZARETH HOSPITAL,PA,PHILADELPHIA,18.0,2573.0,Not Available,1.06,4.3,0.88,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+100228,WESTSIDE REGIONAL MEDICAL CENTER,FL,BROWARD,17.6,7184.0,Not Available,1.06,3.7,1.07,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+390063,UPMC HAMOT,PA,ERIE,17.1,8773.0,Not Available,1.06,3.7,1.15,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+310008,HOLY NAME MEDICAL CENTER,NJ,BERGEN,18.3,5368.0,Not Available,1.06,3.1,0.89,Acute Care Hospitals,Non-profit,5.0,High cost / High readmissions
+310110,ROBERT WOOD JOHNSON UNIVERSITY HOSPITAL AT HAMILTON,NJ,MERCER,16.9,4379.0,Not Available,1.06,3.6,0.75,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+310074,JERSEY CITY MEDICAL CENTER,NJ,HUDSON,18.5,4954.0,Not Available,1.06,3.5,0.88,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+190019,CHRISTUS ST FRANCES CABRINI HOSPITAL,LA,RAPIDES,17.2,5150.0,Not Available,1.06,3.9,0.93,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+100209,HCA FLORIDA KENDALL HOSPITAL,FL,MIAMI-DADE,16.5,7497.0,Not Available,1.06,3.6,0.85,Acute Care Hospitals,For-profit,4.0,High cost / High readmissions
+180116,JACKSON PURCHASE MEDICAL CENTER,KY,GRAVES,18.0,1271.0,Not Available,1.06,4.6,0.95,Acute Care Hospitals,Government,1.0,High cost / High readmissions
+330304,WHITE PLAINS HOSPITAL CENTER,NY,WESTCHESTER,16.7,10761.0,Not Available,1.06,2.6,0.68,Acute Care Hospitals,Non-profit,5.0,High cost / High readmissions
+140197,METHODIST HOSPITAL OF CHICAGO,IL,COOK,17.1,43.0,Not Available,1.06,,,Acute Care Hospitals,Non-profit,,High cost / High readmissions
+360175,TRIHEALTH CLINTON REGIONAL HOSPITAL,OH,CLINTON,16.6,583.0,Not Available,1.06,4.5,0.94,Acute Care Hospitals,Government,2.0,High cost / High readmissions
+370244,COUNCIL OAK COMPREHENSIVE HEALTHCARE,OK,TULSA,17.4,79.0,Not Available,1.06,3.8,0.98,Acute Care Hospitals,Other,,High cost / High readmissions
+100213,HCA FLORIDA BLAKE HOSPITAL,FL,MANATEE,17.3,6656.0,Not Available,1.06,5.1,0.84,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+100223,HCA FLORIDA FORT WALTON-DESTIN HOSPITAL,FL,OKALOOSA,16.4,4857.0,Not Available,1.06,4.5,0.81,Acute Care Hospitals,For-profit,3.0,High cost / High readmissions
+040007,CHI-ST VINCENT INFIRMARY,AR,PULASKI,17.4,5568.0,Not Available,1.06,4.0,0.94,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+330195,LONG ISLAND JEWISH MEDICAL CENTER,NY,NASSAU,17.3,21244.0,Not Available,1.06,2.5,1.12,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+180013,THE MEDICAL CENTER (BOWLING GREEN),KY,WARREN,16.3,5766.0,Not Available,1.06,4.9,1.18,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+440073,MAURY REGIONAL HOSPITAL,TN,MAURY,17.0,5315.0,Not Available,1.06,5.0,1.15,Acute Care Hospitals,Government,3.0,High cost / High readmissions
+100180,HCA FLORIDA ST PETERSBURG HOSPITAL,FL,PINELLAS,17.9,1550.0,Not Available,1.06,3.4,0.89,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+190041,CHRISTUS SHREVEPORT-BOSSIER HEALTH SYSTEM,LA,CADDO,16.8,4710.0,Not Available,1.06,4.5,1.24,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+100161,CENTRAL FLORIDA LAKE MONROE HOSPITAL,FL,SEMINOLE,16.7,3541.0,Not Available,1.06,3.4,1.06,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+490048,LEWISGALE MEDICAL CENTER,VA,SALEM CITY,16.9,7112.0,Not Available,1.05,4.0,0.82,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+040036,BAPTIST HEALTH MEDICAL CENTER NORTH LITTLE ROCK,AR,PULASKI,16.8,5052.0,Not Available,1.05,4.4,0.72,Acute Care Hospitals,Non-profit,1.0,High cost / High readmissions
+230270,BEAUMONT HOSPITAL - TAYLOR,MI,WAYNE,16.3,2047.0,Not Available,1.05,3.9,1.36,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+050149,CALIFORNIA HOSPITAL MEDICAL CENTER LA,CA,LOS ANGELES,17.5,1625.0,Not Available,1.05,3.8,1.15,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+050122,DAMERON HOSPITAL,CA,SAN JOAQUIN,17.7,1183.0,Not Available,1.05,4.6,0.98,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+490020,JOHN RANDOLPH MEDICAL CENTER,VA,HOPEWELL CITY,17.5,1634.0,Not Available,1.05,4.0,0.85,Acute Care Hospitals,For-profit,3.0,High cost / High readmissions
+510038,STONEWALL JACKSON MEMORIAL HOSPITAL COMPANY,WV,LEWIS,17.2,484.0,Not Available,1.05,5.4,0.96,Acute Care Hospitals,Non-profit,1.0,High cost / High readmissions
+520008,WAUKESHA MEMORIAL HOSPITAL,WI,WAUKESHA,16.7,7635.0,Not Available,1.05,3.7,0.93,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+520062,OCONOMOWOC MEMORIAL HOSPITAL,WI,WAUKESHA,16.3,1705.0,Not Available,1.05,4.5,0.94,Acute Care Hospitals,Non-profit,5.0,High cost / High readmissions
+050129,ST BERNARDINE MEDICAL CENTER,CA,SAN BERNARDINO,17.3,4246.0,Not Available,1.05,4.4,0.77,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+330233,BROOKDALE HOSPITAL MEDICAL CENTER,NY,KINGS,17.6,5202.0,Not Available,1.05,4.3,1.31,Acute Care Hospitals,Non-profit,1.0,High cost / High readmissions
+360137,UH CLEVELAND MEDICAL CENTER,OH,CUYAHOGA,17.6,9806.0,Not Available,1.05,3.4,1.07,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+360125,ASHTABULA COUNTY MEDICAL CENTER,OH,ASHTABULA,18.0,2092.0,Not Available,1.05,4.7,0.96,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+360091,MEDINA HOSPITAL,OH,MEDINA,16.6,4574.0,Not Available,1.05,2.9,0.92,Acute Care Hospitals,Non-profit,5.0,High cost / High readmissions
+140233,SAINT ANTHONY MEDICAL CENTER,IL,WINNEBAGO,17.0,6373.0,Not Available,1.05,3.9,0.83,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+330014,JAMAICA HOSPITAL MEDICAL CENTER,NY,QUEENS,17.9,4156.0,Not Available,1.05,3.4,1.62,Acute Care Hospitals,Non-profit,1.0,High cost / High readmissions
+140206,HUMBOLDT PARK HEALTH,IL,COOK,17.6,714.0,Not Available,1.05,4.6,1.04,Acute Care Hospitals,Non-profit,1.0,High cost / High readmissions
+150035,NORTHWEST HEALTH - PORTER,IN,PORTER,16.7,5004.0,Not Available,1.05,5.0,0.75,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+310113,SOUTHERN OCEAN MEDICAL CENTER,NJ,OCEAN,16.3,4770.0,Not Available,1.05,3.7,0.75,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+110036,SAVANNAH HEALTH SERVICES LLC DBA MEMORIAL HEALTH UNIVERSITY MEDICAL CENTER,GA,CHATHAM,17.2,9029.0,Not Available,1.05,6.4,0.72,Acute Care Hospitals,Non-profit,1.0,High cost / High readmissions
+110011,TANNER MEDICAL CENTER - CARROLLTON,GA,CARROLL,18.1,4498.0,Not Available,1.05,4.3,1.58,Acute Care Hospitals,Government,2.0,High cost / High readmissions
+140177,JACKSON PARK HOSPITAL,IL,COOK,16.6,250.0,Not Available,1.05,4.4,0.96,Acute Care Hospitals,Non-profit,1.0,High cost / High readmissions
+140160,MERCYHEALTH FHN HOSPITAL,IL,STEPHENSON,16.4,1718.0,Not Available,1.05,4.4,1.02,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+310006,ST MARY'S GENERAL HOSPITAL,NJ,PASSAIC,17.3,2327.0,Not Available,1.05,3.3,0.88,Acute Care Hospitals,For-profit,3.0,High cost / High readmissions
+310032,INSPIRA MEDICAL CENTER VINELAND,NJ,CUMBERLAND,17.1,5519.0,Not Available,1.05,3.7,0.9,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+140053,ST JOHNS HOSPITAL,IL,SANGAMON,17.2,6638.0,Not Available,1.05,3.9,1.39,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+360079,KETTERING HEALTH MAIN CAMPUS,OH,MONTGOMERY,16.3,10338.0,Not Available,1.05,3.6,0.81,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+370112,NORTHEASTERN HEALTH SYSTEM SEQUOYAH,OK,SEQUOYAH,16.7,174.0,Not Available,1.05,4.0,,Acute Care Hospitals,Government,3.0,High cost / High readmissions
+100256,HCA FLORIDA BAYONET POINT HOSPITAL,FL,PASCO,17.5,8315.0,Not Available,1.05,4.6,1.02,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+100238,HCA FLORIDA NORTHSIDE HOSPITAL,FL,PINELLAS,19.4,4858.0,Not Available,1.05,3.9,0.98,Acute Care Hospitals,For-profit,1.0,High cost / High readmissions
+100276,BROWARD HEALTH CORAL SPRINGS,FL,BROWARD,17.0,3736.0,Not Available,1.05,3.6,0.82,Acute Care Hospitals,Government,4.0,High cost / High readmissions
+390115,JEFFERSON HEALTH- NORTHEAST,PA,PHILADELPHIA,17.0,10064.0,Not Available,1.05,3.6,0.95,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+390096,PENN STATE HEALTH ST. JOSEPH,PA,BERKS,16.4,3837.0,Not Available,1.05,3.7,0.8,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+390067,UPMC PINNACLE HOSPITALS,PA,DAUPHIN,17.3,14418.0,Not Available,1.05,3.1,1.25,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+180070,OWENSBORO HEALTH TWIN LAKES MEDICAL CENTER,KY,GRAYSON,17.2,467.0,Not Available,1.05,3.9,0.96,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+310045,ENGLEWOOD HOSPITAL AND MEDICAL CENTER,NJ,BERGEN,17.9,6810.0,Not Available,1.05,2.9,0.76,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+310076,COOPERMAN BARNABAS MEDICAL CENTER,NJ,ESSEX,16.4,9839.0,Not Available,1.05,3.3,1.06,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+100142,JACKSON HOSPITAL,FL,JACKSON,17.0,852.0,Not Available,1.05,6.3,0.94,Acute Care Hospitals,Government,1.0,High cost / High readmissions
+370113,INTEGRIS GROVE HOSPITAL,OK,DELAWARE,16.3,651.0,Not Available,1.05,4.3,0.95,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+100093,BAPTIST HOSPITAL,FL,ESCAMBIA,16.9,7178.0,Not Available,1.05,4.0,1.15,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+100168,BOCA RATON REGIONAL HOSPITAL,FL,PALM BEACH,17.1,10050.0,Not Available,1.05,3.5,1.13,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+100087,SARASOTA MEMORIAL HOSPITAL,FL,SARASOTA,17.2,24911.0,Not Available,1.05,2.9,0.99,Acute Care Hospitals,Government,5.0,High cost / High readmissions
+390256,MILTON S HERSHEY MEDICAL CENTER,PA,DAUPHIN,16.8,8871.0,Not Available,1.05,3.1,0.7,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+050736,MONTEREY PARK HOSPITAL,CA,LOS ANGELES,16.4,911.0,Not Available,1.05,4.7,0.93,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+180051,JENNIE STUART MEDICAL CENTER,KY,CHRISTIAN,18.1,1147.0,Not Available,1.05,5.8,1.13,Acute Care Hospitals,Non-profit,1.0,High cost / High readmissions
+390142,JEFFERSON EINSTEIN PHILADELPHIA HOSPITAL,PA,PHILADELPHIA,16.8,5038.0,Not Available,1.05,2.9,1.17,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+170013,HAYS MEDICAL CENTER,KS,ELLIS,16.5,2209.0,Not Available,1.05,4.4,1.07,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+180005,HIGHLANDS ARH REGIONAL MEDICAL CENTER,KY,FLOYD,17.1,975.0,Not Available,1.05,5.4,0.92,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+050746,ORANGE COUNTY GLOBAL MEDICAL CENTER,CA,ORANGE,16.8,1986.0,Not Available,1.05,4.5,0.87,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+450028,VALLEY BAPTIST MEDICAL CENTER- BROWNSVILLE,TX,CAMERON,17.6,2854.0,Not Available,1.05,3.6,1.05,Acute Care Hospitals,For-profit,3.0,High cost / High readmissions
+450352,HUNT REGIONAL MEDICAL CENTER,TX,HUNT,16.5,2645.0,Not Available,1.05,4.7,1.38,Acute Care Hospitals,Government,2.0,High cost / High readmissions
+050036,BAKERSFIELD MEMORIAL HOSPITAL,CA,KERN,17.0,4686.0,Not Available,1.05,4.4,0.78,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+260095,CENTERPOINT MEDICAL CENTER,MO,JACKSON,18.3,6507.0,Not Available,1.05,4.1,0.72,Acute Care Hospitals,For-profit,3.0,High cost / High readmissions
+050292,RIVERSIDE UNIVERSITY HEALTH SYSTEM-MEDICAL CENTER,CA,RIVERSIDE,16.3,3994.0,Not Available,1.05,3.1,1.0,Acute Care Hospitals,Government,3.0,High cost / High readmissions
+290057,HENDERSON HOSPITAL,NV,CLARK,18.4,7003.0,Not Available,1.05,4.2,0.92,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+260177,LIBERTY HOSPITAL,MO,CLAY,17.3,3580.0,Not Available,1.05,4.0,0.85,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+230020,BEAUMONT HOSPITAL - DEARBORN,MI,WAYNE,16.8,8366.0,Not Available,1.05,3.3,1.04,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+190313,NEW ORLEANS EAST HOSPITAL,LA,ORLEANS,17.1,258.0,Not Available,1.05,4.7,0.99,Acute Care Hospitals,Government,,High cost / High readmissions
+250104,ANDERSON REGIONAL MEDICAL CENTER,MS,LAUDERDALE,16.6,3305.0,Not Available,1.05,4.2,1.03,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+030036,CHANDLER REGIONAL MEDICAL CENTER,AZ,MARICOPA,16.3,13984.0,Not Available,1.04,3.4,0.94,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+030013,YUMA REGIONAL MEDICAL CENTER,AZ,YUMA,16.6,5785.0,Not Available,1.04,4.8,0.96,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+040041,ST MARYS REGIONAL MEDICAL CENTER,AR,POPE,17.1,1508.0,Not Available,1.04,5.5,1.08,Acute Care Hospitals,For-profit,4.0,High cost / High readmissions
+450675,MEDICAL CITY ARLINGTON,TX,TARRANT,17.4,5296.0,Not Available,1.04,3.4,1.05,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+450388,METHODIST HOSPITAL,TX,BEXAR,17.4,32627.0,Not Available,1.04,3.3,1.23,Acute Care Hospitals,For-profit,4.0,High cost / High readmissions
+390329,JEFFERSON EINSTEIN MONTGOMERY HOSPITAL,PA,MONTGOMERY,16.9,4607.0,Not Available,1.04,3.7,0.81,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+410010,WOMEN & INFANTS HOSPITAL OF RHODE ISLAND,RI,PROVIDENCE,16.4,123.0,Not Available,1.04,3.8,1.0,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+450678,WHITE ROCK MEDICAL CENTER,TX,DALLAS,17.0,333.0,Not Available,1.04,3.6,1.01,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+450702,LONGVIEW REGIONAL MEDICAL CENTER,TX,GREGG,17.9,4634.0,Not Available,1.04,4.5,0.74,Acute Care Hospitals,For-profit,3.0,High cost / High readmissions
+100173,ADVENTHEALTH TAMPA,FL,HILLSBOROUGH,16.8,9681.0,Not Available,1.04,3.4,1.32,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+100071,TAMPA GENERAL HOSPITAL BROOKSVILLE,FL,HERNANDO,18.8,3118.0,Not Available,1.04,4.7,0.83,Acute Care Hospitals,Non-profit,1.0,High cost / High readmissions
+440012,WELLMONT BRISTOL REGIONAL MEDICAL CENTER,TN,SULLIVAN,16.9,6691.0,Not Available,1.04,4.2,0.83,Acute Care Hospitals,Government,2.0,High cost / High readmissions
+420107,MCLEOD HEALTH CHERAW,SC,CHESTERFIELD,19.0,1017.0,Not Available,1.04,4.2,1.27,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+450211,CHI ST LUKES HEALTH MEMORIAL LUFKIN,TX,ANGELINA,17.5,3396.0,Not Available,1.04,4.5,1.03,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+050761,PROVIDENCE CEDARS SINAI TARZANA MEDICAL CENTER,CA,LOS ANGELES,16.6,4943.0,Not Available,1.04,3.4,0.9,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+340116,FRYE REGIONAL MEDICAL CENTER,NC,CATAWBA,17.4,4289.0,Not Available,1.04,4.1,0.97,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+110142,EVANS MEMORIAL HOSPITAL,GA,EVANS,16.3,179.0,Not Available,1.04,5.2,0.99,Acute Care Hospitals,Government,,High cost / High readmissions
+230244,GARDEN CITY HOSPITAL,MI,WAYNE,18.8,2855.0,Not Available,1.04,3.9,0.87,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+010007,MIZELL MEMORIAL HOSPITAL,AL,COVINGTON,16.9,368.0,Not Available,1.04,6.7,1.08,Acute Care Hospitals,Non-profit,1.0,High cost / High readmissions
+100288,ST MARY'S MEDICAL CENTER,FL,PALM BEACH,17.3,3131.0,Not Available,1.04,3.8,1.0,Acute Care Hospitals,For-profit,1.0,High cost / High readmissions
+250085,MARION GENERAL HOSPITAL,MS,MARION,16.9,190.0,Not Available,1.04,3.8,,Acute Care Hospitals,Government,1.0,High cost / High readmissions
+390117,UPMC BEDFORD MEMORIAL,PA,BEDFORD,16.4,799.0,Not Available,1.04,3.9,,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+360112,MERCY ST VINCENT MEDICAL CENTER,OH,LUCAS,16.4,13161.0,Not Available,1.04,3.0,0.81,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+140101,MORRIS HOSPITAL & HEALTHCARE CENTERS,IL,GRUNDY,18.0,1626.0,Not Available,1.04,4.4,0.9,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+390156,MERCY CATHOLIC MEDICAL CENTER- MERCY FITZGERALD,PA,DELAWARE,16.9,2570.0,Not Available,1.04,3.7,1.2,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+100291,ORLANDO HEALTH MELBOURNE HOSPITAL,FL,BREVARD,17.0,2191.0,Not Available,1.04,5.3,0.79,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+230070,COVENANT MEDICAL CENTER,MI,SAGINAW,17.1,9060.0,Not Available,1.04,3.9,1.27,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+230146,WYANDOTTE HOSPITAL AND MEDICAL CENTER,MI,WAYNE,16.5,5910.0,Not Available,1.04,3.9,1.34,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+150150,DUPONT HOSPITAL LLC,IN,ALLEN,16.3,1004.0,Not Available,1.04,3.9,0.88,Acute Care Hospitals,For-profit,4.0,High cost / High readmissions
+440183,ST FRANCIS HOSPITAL,TN,SHELBY,19.7,4437.0,Not Available,1.04,4.9,1.19,Acute Care Hospitals,For-profit,1.0,High cost / High readmissions
+450002,THE HOSPITALS OF PROVIDENCE - MEMORIAL CAMPUS,TX,EL PASO,16.9,2735.0,Not Available,1.04,3.7,0.92,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+360145,UNIVERSITY HOSPITALS - ELYRIA MEDICAL CENTER,OH,LORAIN,17.0,4489.0,Not Available,1.04,3.8,0.86,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+450072,CHI ST LUKE'S HEALTH BRAZOSPORT,TX,BRAZORIA,18.0,1872.0,Not Available,1.04,4.0,0.91,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+220175,METROWEST MEDICAL CENTER,MA,MIDDLESEX,16.3,2485.0,Not Available,1.04,3.1,1.16,Acute Care Hospitals,Non-profit,1.0,High cost / High readmissions
+450090,NORTH TEXAS MEDICAL CENTER,TX,COOKE,16.4,770.0,Not Available,1.04,3.9,0.94,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+080004,"BAYHEALTH MEDICAL CENTER, KENT CAMPUS",DE,KENT,17.8,5862.0,Not Available,1.04,4.5,0.98,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+440120,PHYSICIANS REGIONAL MEDICAL CENTER,TN,KNOX,16.9,8317.0,Not Available,1.04,4.4,0.82,Acute Care Hospitals,For-profit,3.0,High cost / High readmissions
+330127,JACOBI MEDICAL CENTER,NY,BRONX,18.3,5400.0,Not Available,1.04,3.2,1.14,Acute Care Hospitals,Government,2.0,High cost / High readmissions
+340097,HUGH CHATHAM MEMORIAL HOSPITAL,NC,SURRY,16.9,990.0,Not Available,1.04,5.3,0.99,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+190102,"OUR LADY OF LOURDES REGIONAL MEDICAL CENTER, INC",LA,LAFAYETTE,16.9,7572.0,Not Available,1.04,4.2,0.9,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+330059,MONTEFIORE MEDICAL CENTER,NY,BRONX,17.2,24687.0,Not Available,1.04,2.4,0.97,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+320085,MOUNTAIN VIEW REGIONAL MEDICAL CENTER,NM,DONA ANA,17.2,3156.0,Not Available,1.04,3.9,0.8,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+140150,UNIVERSITY OF ILLINOIS HOSPITAL AND CLINICS,IL,COOK,18.4,2756.0,Not Available,1.04,3.3,0.89,Acute Care Hospitals,Government,4.0,High cost / High readmissions
+450033,VHS HARLINGEN HOSPITAL COMPANY LLC,TX,CAMERON,16.9,5736.0,Not Available,1.04,3.5,1.33,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+090008,UNITED MEDICAL CENTER,DC,THE DISTRICT,16.3,461.0,Not Available,1.04,3.6,0.93,Acute Care Hospitals,For-profit,3.0,High cost / High readmissions
+670055,METHODIST HOSPITAL  STONE OAK,TX,BEXAR,16.3,7409.0,Not Available,1.04,3.3,0.8,Acute Care Hospitals,For-profit,4.0,High cost / High readmissions
+050243,DESERT REGIONAL MEDICAL CENTER,CA,RIVERSIDE,17.7,5650.0,Not Available,1.04,4.2,0.9,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+360055,INSIGHT HOSPITAL AND MEDICAL CENTER TRUMBULL,OH,TRUMBULL,16.9,1194.0,Not Available,1.04,4.1,0.89,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+100038,MEMORIAL REGIONAL HOSPITAL,FL,BROWARD,17.3,8661.0,Not Available,1.04,3.6,0.98,Acute Care Hospitals,Government,3.0,High cost / High readmissions
+110034,"WELLSTAR MCG HEALTH, AFFILIATED WITH MED COL",GA,RICHMOND,17.6,5096.0,Not Available,1.04,3.9,1.27,Acute Care Hospitals,Non-profit,1.0,High cost / High readmissions
+110075,EAST GEORGIA REGIONAL MEDICAL CENTER,GA,BULLOCH,17.7,3618.0,Not Available,1.04,4.3,1.05,Acute Care Hospitals,For-profit,3.0,High cost / High readmissions
+050248,NATIVIDAD MEDICAL CENTER,CA,MONTEREY,16.3,1060.0,Not Available,1.04,4.4,1.09,Acute Care Hospitals,Government,3.0,High cost / High readmissions
+040014,WHITE COUNTY MEDICAL CENTER,AR,WHITE,18.8,4233.0,Not Available,1.04,4.3,0.84,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+050295,MERCY HOSPITAL,CA,KERN,17.3,3127.0,Not Available,1.04,4.0,0.89,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+050740,CEDAR-SINAI MARINA DEL REY HOSPITAL,CA,LOS ANGELES,16.9,2015.0,Not Available,1.04,3.1,0.86,Acute Care Hospitals,For-profit,4.0,High cost / High readmissions
+450193,Baylor St Lukes Medical Center,TX,HARRIS,17.5,8789.0,Not Available,1.04,2.9,1.07,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+050775,TEMECULA VALLEY HOSPITAL,CA,RIVERSIDE,17.2,4425.0,Not Available,1.04,4.3,1.18,Acute Care Hospitals,For-profit,4.0,High cost / High readmissions
+220001,UMASS MEMORIAL HEALTHALLIANCE HOSPITALS,MA,WORCESTER,16.5,3980.0,Not Available,1.04,3.2,1.26,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+450647,MEDICAL CITY DALLAS HOSPITAL,TX,DALLAS,17.0,6630.0,Not Available,1.04,3.5,0.69,Acute Care Hospitals,For-profit,3.0,High cost / High readmissions
+450634,MEDICAL CITY DENTON,TX,DENTON,17.8,7389.0,Not Available,1.04,4.1,0.84,Acute Care Hospitals,For-profit,4.0,High cost / High readmissions
+050128,TRI-CITY MEDICAL CENTER,CA,SAN DIEGO,16.8,3713.0,Not Available,1.04,4.4,0.97,Acute Care Hospitals,Government,1.0,High cost / High readmissions
+100122,NORTH OKALOOSA MEDICAL CENTER,FL,OKALOOSA,17.1,2410.0,Not Available,1.03,4.9,0.84,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+420019,MUSC HEALTH CHESTER MEDICAL CENTER,SC,CHESTER,16.6,328.0,Not Available,1.03,4.4,1.19,Acute Care Hospitals,For-profit,,High cost / High readmissions
+040029,"CONWAY REGIONAL MEDICAL CENTER, INC",AR,FAULKNER,16.9,3071.0,Not Available,1.03,4.3,1.05,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+450346,BAPTIST BEAUMONT HOSPITAL,TX,JEFFERSON,18.1,5789.0,Not Available,1.03,5.5,0.9,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+140103,ST BERNARD HOSPITAL,IL,COOK,17.9,400.0,Not Available,1.03,5.3,0.96,Acute Care Hospitals,Non-profit,1.0,High cost / High readmissions
+360211,TRINITY MEDICAL CTR EAST &TRINITY MEDICAL CTR WEST,OH,JEFFERSON,18.2,3157.0,Not Available,1.03,3.7,0.94,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+390110,CONEMAUGH MEMORIAL MEDICAL CENTER,PA,CAMBRIA,18.0,7229.0,Not Available,1.03,3.8,1.14,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+390268,MOUNT NITTANY MEDICAL CENTER,PA,CENTRE,16.8,5715.0,Not Available,1.03,3.0,1.02,Acute Care Hospitals,Non-profit,5.0,High cost / High readmissions
+310003,PALISADES MEDICAL CENTER,NJ,HUDSON,17.1,2274.0,Not Available,1.03,3.6,0.84,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+180132,LAKE CUMBERLAND REGIONAL HOSPITAL,KY,PULASKI,17.0,3251.0,Not Available,1.03,5.9,0.9,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+280081,CHI HEALTH IMMANUEL,NE,DOUGLAS,16.6,2504.0,Not Available,1.03,3.4,0.85,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+290001,RENOWN REGIONAL MEDICAL CENTER,NV,WASHOE,16.7,10644.0,Not Available,1.03,3.4,0.99,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+280023,CHI HEALTH ST. FRANCIS,NE,HALL,16.4,1623.0,Not Available,1.03,3.4,0.81,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+100067,ST ANTHONYS HOSPITAL,FL,PINELLAS,17.7,8949.0,Not Available,1.03,4.2,0.94,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+100166,HCA FLORIDA SARASOTA DOCTORS HOSPITAL,FL,SARASOTA,17.0,4250.0,Not Available,1.03,3.7,0.9,Acute Care Hospitals,For-profit,4.0,High cost / High readmissions
+420049,CONWAY MEDICAL CENTER,SC,HORRY,17.9,3312.0,Not Available,1.03,4.8,0.94,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+440049,METHODIST HOSPITALS OF MEMPHIS,TN,SHELBY,18.0,15847.0,Not Available,1.03,4.1,1.39,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+100212,MARION COMMUNTIY HOSPITAL,FL,MARION,17.4,17631.0,Not Available,1.03,5.4,1.34,Acute Care Hospitals,For-profit,1.0,High cost / High readmissions
+100264,HCA FLORIDA OAK HILL HOSPITAL,FL,HERNANDO,17.3,9186.0,Not Available,1.03,4.4,0.74,Acute Care Hospitals,For-profit,1.0,High cost / High readmissions
+450068,MEMORIAL HERMANN - TEXAS MEDICAL CENTER,TX,HARRIS,16.3,12582.0,Not Available,1.03,2.8,0.89,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+370049,STILLWATER MEDICAL CENTER,OK,PAYNE,18.3,2520.0,Not Available,1.03,3.6,0.91,Acute Care Hospitals,Government,4.0,High cost / High readmissions
+370047,"MERCY HOSPITAL ARDMORE, INC",OK,CARTER,16.9,2718.0,Not Available,1.03,3.3,0.94,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+220116,TUFTS MEDICAL CENTER,MA,SUFFOLK,16.5,4968.0,Not Available,1.03,3.4,1.51,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+370078,OKLAHOMA STATE UNIVERSITY MEDICAL CENTER,OK,TULSA,17.7,1787.0,Not Available,1.03,4.5,0.83,Acute Care Hospitals,Government,2.0,High cost / High readmissions
+220077,BAYSTATE MEDICAL CENTER,MA,HAMPDEN,18.4,15394.0,Not Available,1.03,3.2,1.73,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+310086,JEFFERSON STRATFORD HOSPITAL,NJ,CAMDEN,18.2,11337.0,Not Available,1.03,3.3,0.99,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+310050,SAINT CLARE'S HOSPITAL/ DENVILLE CAMPUS,NJ,MORRIS,18.5,5412.0,Not Available,1.03,4.2,0.79,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+230024,SINAI-GRACE HOSPITAL,MI,WAYNE,17.6,3726.0,Not Available,1.03,3.7,1.33,Acute Care Hospitals,For-profit,1.0,High cost / High readmissions
+310014,COOPER UNIVERSITY HOSPITAL,NJ,CAMDEN,17.1,9057.0,Not Available,1.03,3.8,2.29,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+310022,WEST JERSEY HOSPITAL,NJ,CAMDEN,16.9,11925.0,Not Available,1.03,4.3,1.04,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+230142,COREWELL HEALTH WAYNE HOSPITAL,MI,WAYNE,17.1,2092.0,Not Available,1.03,3.6,1.12,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+260096,NKC HEALTH,MO,CLAY,16.8,8313.0,Not Available,1.03,3.4,1.36,Acute Care Hospitals,Government,4.0,High cost / High readmissions
+170176,OVERLAND PARK REG MED CTR,KS,JOHNSON,18.0,4882.0,Not Available,1.03,3.9,0.96,Acute Care Hospitals,For-profit,4.0,High cost / High readmissions
+170023,ST. CATHERINE HOSPITAL - GARDEN CITY,KS,FINNEY,16.6,699.0,Not Available,1.03,3.8,0.87,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+180102,MERCY HEALTH - LOURDES HOSPITAL,KY,MC CRACKEN,16.4,3604.0,Not Available,1.03,4.1,0.77,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+310031,DEBORAH HEART AND LUNG CENTER,NJ,BURLINGTON,16.8,1778.0,Not Available,1.03,4.2,1.66,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+180056,DEACONESS HENDERSON HOSPITAL,KY,HENDERSON,16.3,2046.0,Not Available,1.03,3.9,0.96,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+280009,CHI HEALTH GOOD SAMARITAN,NE,BUFFALO,16.4,2087.0,Not Available,1.03,3.5,0.87,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+440046,TRISTAR HORIZON MEDICAL CENTER,TN,DICKSON,16.7,2809.0,Not Available,1.03,4.7,0.91,Acute Care Hospitals,For-profit,3.0,High cost / High readmissions
+390016,UPMC JAMESON,PA,LAWRENCE,16.9,3586.0,Not Available,1.03,4.0,1.15,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+370211,INTEGRIS CANADIAN VALLEY HOSPITAL,OK,CANADIAN,16.4,1609.0,Not Available,1.03,5.3,0.9,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+100132,SOUTH FLORIDA BAPTIST HOSPITAL,FL,HILLSBOROUGH,16.4,3110.0,Not Available,1.03,4.1,1.09,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+100127,MORTON PLANT HOSPITAL,FL,PINELLAS,17.2,14263.0,Not Available,1.03,4.2,1.16,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+390267,FORBES HOSPITAL,PA,ALLEGHENY,16.5,5970.0,Not Available,1.03,3.2,1.22,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+140172,FRANCISCAN HEALTH OLYMPIA & CHICAGO HEIGHTS,IL,COOK,16.8,3503.0,Not Available,1.03,3.2,1.24,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+140135,DECATUR MEMORIAL HOSPITAL,IL,MACON,16.6,3841.0,Not Available,1.03,4.9,0.98,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+140180,PRESENCE SAINTS MARY AND ELIZABETH MEDICAL CENTER,IL,COOK,16.3,1609.0,Not Available,1.03,3.8,0.91,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+140148,MEMORIAL MEDICAL CENTER,IL,SANGAMON,17.3,9863.0,Not Available,1.03,4.1,1.3,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+330393,SUNY/STONY BROOK UNIVERSITY HOSPITAL,NY,SUFFOLK,16.4,15332.0,Not Available,1.03,2.8,1.13,Acute Care Hospitals,Government,5.0,High cost / High readmissions
+360025,FIRELANDS REGIONAL MEDICAL CENTER,OH,ERIE,17.4,3614.0,Not Available,1.03,5.5,0.94,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+360016,THE JEWISH HOSPITAL-MERCY HEALTH,OH,HAMILTON,17.2,5071.0,Not Available,1.03,3.3,0.73,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+070028,ST VINCENT'S MEDICAL CENTER,CT,FAIRFIELD,16.4,5377.0,Not Available,1.03,3.4,0.87,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+100017,HALIFAX HEALTH MEDICAL CENTER,FL,VOLUSIA,16.5,7827.0,Not Available,1.03,3.4,1.36,Acute Care Hospitals,Government,2.0,High cost / High readmissions
+100035,MANATEE MEMORIAL HOSPITAL,FL,MANATEE,16.4,8015.0,Not Available,1.03,5.0,0.68,Acute Care Hospitals,For-profit,3.0,High cost / High readmissions
+190017,OPELOUSAS GENERAL HEALTH SYSTEM,LA,ST. LANDRY,17.3,1336.0,Not Available,1.03,5.0,0.94,Acute Care Hospitals,Government,2.0,High cost / High readmissions
+320018,MEMORIAL MEDICAL CENTER,NM,DONA ANA,17.0,3025.0,Not Available,1.03,4.9,1.07,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+330126,GARNET HEALTH MEDICAL CENTER,NY,ORANGE,16.9,8405.0,Not Available,1.03,4.4,0.83,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+330198,MOUNT SINAI SOUTH NASSAU,NY,NASSAU,16.5,7870.0,Not Available,1.03,3.1,0.76,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+330169,MOUNT SINAI BETH ISRAEL,NY,NEW YORK,16.6,5866.0,Not Available,1.03,3.0,1.0,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+330106,NORTH SHORE UNIVERSITY HOSPITAL,NY,NASSAU,17.4,19223.0,Not Available,1.03,2.5,1.16,Acute Care Hospitals,Non-profit,5.0,High cost / High readmissions
+140191,INGALLS MEMORIAL HOSPITAL,IL,COOK,16.4,2799.0,Not Available,1.03,3.7,1.17,Acute Care Hospitals,Other,2.0,High cost / High readmissions
+140280,TRINITY ROCK ISLAND,IL,ROCK ISLAND,16.3,4479.0,Not Available,1.03,3.1,1.11,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+140289,ANDERSON HOSPITAL,IL,MADISON,17.8,2872.0,Not Available,1.03,5.6,1.21,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+330119,LENOX HILL HOSPITAL,NY,NEW YORK,16.6,8983.0,Not Available,1.03,2.9,1.0,Acute Care Hospitals,Non-profit,5.0,High cost / High readmissions
+450039,JPS HEALTH NETWORK,TX,TARRANT,16.5,3288.0,Not Available,1.03,3.6,1.18,Acute Care Hospitals,Government,4.0,High cost / High readmissions
+150006,NORTHWEST HEALTH-LA PORTE,IN,LA PORTE,16.7,2031.0,Not Available,1.03,4.3,0.81,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+510070,RALEIGH GENERAL HOSPITAL,WV,RALEIGH,17.6,4065.0,Not Available,1.03,4.7,1.04,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+030119,MERCY GILBERT MEDICAL CENTER,AZ,MARICOPA,16.4,7005.0,Not Available,1.03,3.8,1.06,Acute Care Hospitals,Non-profit,5.0,High cost / High readmissions
+110086,WASHINGTON COUNTY REGIONAL MEDICAL CENTER,GA,WASHINGTON,17.1,198.0,Not Available,1.03,4.7,,Acute Care Hospitals,Government,,High cost / High readmissions
+360064,MH ST ELIZABETH YOUNGSTOWN HOSPITAL,OH,MAHONING,17.5,8858.0,Not Available,1.03,4.0,0.9,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+490107,RESTON HOSPITAL CENTER,VA,FAIRFAX,16.6,3954.0,Not Available,1.03,3.4,0.7,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+030043,CANYON VISTA MEDICAL CENTER,AZ,COCHISE,17.4,2025.0,Not Available,1.03,4.4,1.09,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+510062,BECKLEY ARH HOSPITAL,WV,RALEIGH,17.9,1584.0,Not Available,1.03,4.6,0.87,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+250102,MISSISSIPPI BAPTIST MEDICAL CENTER,MS,HINDS,16.8,9408.0,Not Available,1.03,4.0,1.81,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+050464,DOCTORS MEDICAL CENTER,CA,STANISLAUS,16.8,6329.0,Not Available,1.03,4.6,1.06,Acute Care Hospitals,For-profit,1.0,High cost / High readmissions
+510001,"WEST VIRGINIA UNIVERSITY HOSPITALS, INC",WV,MONONGALIA,17.0,11459.0,Not Available,1.03,3.4,2.33,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+050586,CHINO VALLEY MEDICAL CENTER,CA,SAN BERNARDINO,18.0,1574.0,Not Available,1.03,3.7,0.88,Acute Care Hospitals,For-profit,4.0,High cost / High readmissions
+050717,LAC/RANCHO LOS AMIGOS NATIONAL REHABILITATION  CTR,CA,LOS ANGELES,16.5,73.0,Not Available,1.03,3.7,0.91,Acute Care Hospitals,Government,3.0,High cost / High readmissions
+450213,UNIVERSITY HEALTH SYSTEM,TX,BEXAR,17.0,7004.0,Not Available,1.03,3.6,0.87,Acute Care Hospitals,Government,3.0,High cost / High readmissions
+450584,WILBARGER GENERAL HOSPITAL,TX,WILBARGER,17.9,320.0,Not Available,1.03,5.4,0.97,Acute Care Hospitals,Government,,High cost / High readmissions
+050624,HENRY MAYO NEWHALL  HOSPITAL,CA,LOS ANGELES,16.3,4344.0,Not Available,1.02,3.5,1.4,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+450137,BAYLOR SCOTT AND WHITE ALL SAINTS MEDICAL CENTER,TX,TARRANT,17.0,5918.0,Not Available,1.02,2.7,1.15,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+060032,HCA HEALTHONE ROSE,CO,DENVER,16.5,2716.0,Not Available,1.02,3.6,0.9,Acute Care Hospitals,For-profit,4.0,High cost / High readmissions
+670060,BAYLOR SCOTT AND WHITE MEDICAL CENTER SUNNYVALE,TX,DALLAS,17.7,2073.0,Not Available,1.02,4.6,0.95,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+220046,BERKSHIRE MEDICAL CENTER,MA,BERKSHIRE,17.0,4543.0,Not Available,1.02,3.4,0.93,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+490019,UVA HEALTH CULPEPER MEDICAL CENTER,VA,CULPEPER,17.2,1700.0,Not Available,1.02,4.2,0.94,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+050701,SOUTHWEST HEALTHCARE RANCHO SPRINGS HOSPITAL,CA,RIVERSIDE,17.9,6210.0,Not Available,1.02,4.4,1.02,Acute Care Hospitals,For-profit,3.0,High cost / High readmissions
+050777,KAISER FOUNDATION HOSPITAL - SAN LEANDRO,CA,ALAMEDA,17.5,3671.0,Not Available,1.02,4.3,0.92,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+050784,ADVENTIST HEALTH TULARE,CA,TULARE,16.8,664.0,Not Available,1.02,3.3,0.95,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+100044,CLEVELAND CLINIC MARTIN NORTH HOSPITAL,FL,MARTIN,16.6,15208.0,Not Available,1.02,3.1,0.96,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+100055,ADVENTHEALTH NORTH PINELLAS,FL,PINELLAS,16.5,2963.0,Not Available,1.02,4.2,0.94,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+220074,SOUTHCOAST HOSPITALS GROUP,MA,BRISTOL,16.9,14123.0,Not Available,1.02,3.0,0.92,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+050261,SIERRA VIEW MEDICAL CENTER,CA,TULARE,16.5,1463.0,Not Available,1.02,4.7,1.12,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+050380,GOOD SAMARITAN HOSPITAL,CA,SANTA CLARA,16.6,6705.0,Not Available,1.02,3.3,0.93,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+490032,MEDICAL COLLEGE OF VIRGINIA HOSPITALS,VA,RICHMOND CITY,16.8,8656.0,Not Available,1.02,3.2,1.11,Acute Care Hospitals,Government,4.0,High cost / High readmissions
+050561,KAISER FOUNDATION HOSPITAL - WEST LA,CA,LOS ANGELES,16.3,3852.0,Not Available,1.02,4.3,1.05,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+260032,BARNES JEWISH HOSPITAL,MO,ST. LOUIS CITY,17.0,15170.0,Not Available,1.02,2.7,1.11,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+180049,BAPTIST HEALTH RICHMOND,KY,MADISON,17.2,1616.0,Not Available,1.02,4.5,0.9,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+230099,PROMEDICA MONROE REGIONAL HOSPITAL,MI,MONROE,16.6,2020.0,Not Available,1.02,4.1,1.12,Acute Care Hospitals,Non-profit,1.0,High cost / High readmissions
+360161,MH ST JOSEPH WARREN HOSPITAL,OH,TRUMBULL,16.9,4072.0,Not Available,1.02,3.8,0.85,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+450035,ST JOSEPH MEDICAL CENTER,TX,HARRIS,18.1,818.0,Not Available,1.02,4.6,0.95,Acute Care Hospitals,Other,3.0,High cost / High readmissions
+440057,CLAIBORNE MEDICAL CENTER,TN,CLAIBORNE,16.9,557.0,Not Available,1.02,5.0,1.08,Acute Care Hospitals,Government,,High cost / High readmissions
+450087,MEDICAL CITY NORTH HILLS,TX,TARRANT,17.7,3303.0,Not Available,1.02,3.8,1.01,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+190118,DESOTO REGIONAL HEALTH SYSTEM,LA,DE SOTO,17.7,229.0,Not Available,1.02,5.4,0.98,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+150046,TERRE HAUTE REGIONAL HOSPITAL,IN,VIGO,17.1,1300.0,Not Available,1.02,4.1,0.89,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+330202,KINGS COUNTY HOSPITAL CENTER,NY,KINGS,16.9,3376.0,Not Available,1.02,3.3,1.45,Acute Care Hospitals,Government,1.0,High cost / High readmissions
+190034,ABBEVILLE GENERAL HOSPITAL,LA,VERMILION,17.2,512.0,Not Available,1.02,4.8,0.96,Acute Care Hospitals,Government,3.0,High cost / High readmissions
+100034,"MOUNT SINAI MEDICAL CENTER OF FLORIDA, INC",FL,MIAMI-DADE,17.4,10774.0,Not Available,1.02,3.0,1.03,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+070033,DANBURY HOSPITAL,CT,FAIRFIELD,16.4,8150.0,Not Available,1.02,3.3,0.79,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+190114,CLAIBORNE MEMORIAL MEDICAL CENTER,LA,CLAIBORNE,17.6,487.0,Not Available,1.02,5.4,,Acute Care Hospitals,Government,1.0,High cost / High readmissions
+330221,WYCKOFF HEIGHTS MEDICAL CENTER,NY,KINGS,19.5,3613.0,Not Available,1.02,4.1,0.86,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+110028,PIEDMONT AUGUSTA HOSPITAL,GA,RICHMOND,17.8,10167.0,Not Available,1.02,4.5,0.92,Acute Care Hospitals,Government,2.0,High cost / High readmissions
+330350,SUNY/DOWNSTATE UNIVERSITY HOSPITAL OF BROOKLYN,NY,KINGS,18.3,2494.0,Not Available,1.02,3.6,1.32,Acute Care Hospitals,Government,1.0,High cost / High readmissions
+030110,ABRAZO WEST CAMPUS,AZ,MARICOPA,17.0,5251.0,Not Available,1.02,4.1,1.06,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+140181,SOUTH SHORE HOSPITAL,IL,COOK,17.8,201.0,Not Available,1.02,3.8,0.96,Acute Care Hospitals,Non-profit,,High cost / High readmissions
+190005,UNIVERSITY MEDICAL CENTER NEW ORLEANS,LA,ORLEANS,17.3,3093.0,Not Available,1.02,4.2,1.14,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+260191,BARNES-JEWISH ST PETERS HOSPITAL,MO,ST. CHARLES,16.5,4090.0,Not Available,1.02,3.7,0.99,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+280060,CHI HEALTH BERGAN MERCY,NE,DOUGLAS,16.6,5221.0,Not Available,1.02,3.5,0.83,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+280127,LINCOLN SURGICAL HOSPITAL,NE,LANCASTER,16.5,81.0,Not Available,1.02,3.8,0.95,Acute Care Hospitals,For-profit,,High cost / High readmissions
+100069,AdventHealth Carrollwood,FL,HILLSBOROUGH,16.4,3110.0,Not Available,1.02,3.6,1.01,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+420080,NOVANT HEALTH HILTON HEAD MEDICAL CENTER,SC,BEAUFORT,17.8,3094.0,Not Available,1.02,4.0,0.85,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+410004,ROGER WILLIAMS MEDICAL CENTER,RI,PROVIDENCE,16.3,1558.0,Not Available,1.02,4.0,0.87,Acute Care Hospitals,For-profit,3.0,High cost / High readmissions
+420026,MUSC HEALTH COLUMBIA MEDICAL CENTER DOWNTOWN,SC,RICHLAND,17.3,4848.0,Not Available,1.02,3.7,1.14,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+450324,TEXOMA MEDICAL CENTER,TX,GRAYSON,16.8,8582.0,Not Available,1.02,3.3,0.89,Acute Care Hospitals,For-profit,4.0,High cost / High readmissions
+010101,CITIZENS BAPTIST MEDICAL CENTER,AL,TALLADEGA,16.4,581.0,Not Available,1.02,4.7,0.97,Acute Care Hospitals,Non-profit,1.0,High cost / High readmissions
+010103,PRINCETON BAPTIST MEDICAL CENTER,AL,JEFFERSON,17.3,4499.0,Not Available,1.02,4.2,1.53,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+010024,JACKSON HOSPITAL & CLINIC INC,AL,MONTGOMERY,16.7,3276.0,Not Available,1.02,5.4,1.4,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+450447,NAVARRO REGIONAL HOSPITAL,TX,NAVARRO,18.0,889.0,Not Available,1.02,3.7,0.92,Acute Care Hospitals,Government,2.0,High cost / High readmissions
+450742,BAYLOR SCOTT AND WHITE MEDICAL CENTER LAKE POINTE,TX,DALLAS,16.7,3655.0,Not Available,1.02,4.3,0.79,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+230227,MCLAREN MACOMB,MI,MACOMB,16.5,5080.0,Not Available,1.02,4.2,1.2,Acute Care Hospitals,Non-profit,1.0,High cost / High readmissions
+190002,OCHSNER LAFAYETTE GENERAL MEDICAL CENTER,LA,LAFAYETTE,16.9,8736.0,Not Available,1.02,4.3,1.36,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+190278,SPECIALISTS HOSPITAL SHREVEPORT,LA,CADDO,16.5,580.0,Not Available,1.02,3.7,0.78,Acute Care Hospitals,For-profit,,High cost / High readmissions
+250007,MEMORIAL HOSPITAL BILOXI,MS,HARRISON,16.6,758.0,Not Available,1.02,4.6,0.95,Acute Care Hospitals,For-profit,1.0,High cost / High readmissions
+310069,INSPIRA MEDICAL CENTER MULLICA HILL,NJ,SALEM,17.2,7004.0,Not Available,1.02,3.6,1.02,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+180104,BAPTIST HEALTH PADUCAH,KY,MC CRACKEN,16.7,4303.0,Not Available,1.02,4.0,1.23,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+180064,SAINT JOSEPH MOUNT STERLING,KY,MONTGOMERY,16.8,744.0,Not Available,1.02,3.5,1.03,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+180027,MURRAY-CALLOWAY COUNTY HOSPITAL,KY,CALLOWAY,16.9,1489.0,Not Available,1.02,4.5,1.0,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+170182,MENORAH MEDICAL CENTER,KS,JOHNSON,17.9,4094.0,Not Available,1.02,3.4,0.88,Acute Care Hospitals,For-profit,3.0,High cost / High readmissions
+180067,UNIVERSITY OF KENTUCKY HOSPITAL,KY,FAYETTE,17.0,10924.0,Not Available,1.02,3.3,1.13,Acute Care Hospitals,Government,4.0,High cost / High readmissions
+100258,DELRAY MEDICAL CENTER,FL,PALM BEACH,18.3,13080.0,Not Available,1.02,3.3,1.25,Acute Care Hospitals,For-profit,1.0,High cost / High readmissions
+370054,GRADY MEMORIAL HOSPITAL,OK,GRADY,17.3,575.0,Not Available,1.02,5.5,1.01,Acute Care Hospitals,Government,2.0,High cost / High readmissions
+370097,SOUTHWESTERN MEDICAL CENTER,OK,COMANCHE,18.8,662.0,Not Available,1.02,4.9,1.14,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+100231,HCA FLORIDA WEST HOSPITAL,FL,ESCAMBIA,16.5,6221.0,Not Available,1.02,4.0,0.76,Acute Care Hospitals,For-profit,3.0,High cost / High readmissions
+100002,BETHESDA HOSPITAL EAST,FL,PALM BEACH,18.0,8724.0,Not Available,1.02,4.2,0.87,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+390150,UPMC GREENE,PA,GREENE,17.6,165.0,Not Available,1.02,5.1,,Acute Care Hospitals,Non-profit,,High cost / High readmissions
+390044,READING HOSPITAL,PA,BERKS,17.3,13770.0,Not Available,1.02,2.7,0.94,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+450659,HCA HOUSTON HEALTHCARE MEDICAL CENTER,TX,HARRIS,17.7,1987.0,Not Available,1.02,3.6,1.17,Acute Care Hospitals,For-profit,4.0,High cost / High readmissions
+370158,PURCELL MUNICIPAL HOSPITAL,OK,MCCLAIN,16.7,91.0,Not Available,1.02,4.1,,Acute Care Hospitals,Government,3.0,High cost / High readmissions
+370236,INTEGRIS HEALTH EDMOND HOSPITAL,OK,OKLAHOMA,16.5,1752.0,Not Available,1.02,5.0,0.88,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+250048,ST DOMINIC-JACKSON MEMORIAL HOSPITAL,MS,HINDS,18.7,10544.0,Not Available,1.02,4.6,1.11,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+250097,SOUTHWEST MS REGIONAL MEDICAL CENTER,MS,PIKE,16.5,1371.0,Not Available,1.02,5.4,0.93,Acute Care Hospitals,Government,2.0,High cost / High readmissions
+300011,ST JOSEPH HOSPITAL,NH,HILLSBOROUGH,16.4,2676.0,Not Available,1.02,3.7,0.94,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+300029,PORTSMOUTH REGIONAL HOSPITAL,NH,ROCKINGHAM,16.4,4667.0,Not Available,1.02,3.6,0.95,Acute Care Hospitals,For-profit,3.0,High cost / High readmissions
+390027,TEMPLE UNIVERSITY HOSPITAL,PA,PHILADELPHIA,16.9,9183.0,Not Available,1.02,3.0,0.89,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+260077,MERCY HOSPITAL SOUTH,MO,ST. LOUIS,16.6,13216.0,Not Available,1.02,3.0,0.71,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+390125,WAYNE MEMORIAL HOSPITAL,PA,WAYNE,16.6,1529.0,Not Available,1.02,4.9,0.91,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+360082,EUCLID HOSPITAL,OH,CUYAHOGA,16.6,1756.0,Not Available,1.02,3.7,0.89,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+390002,UPMC MCKEESPORT HOSPITAL,PA,ALLEGHENY,16.6,1309.0,Not Available,1.02,3.5,0.96,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+100359,SARASOTA MEMORIAL HOSPITAL - VENICE,FL,SARASOTA,17.5,10662.0,Not Available,1.02,3.5,0.7,Acute Care Hospitals,Government,5.0,High cost / High readmissions
+040055,BAPTIST HEALTH - FORT SMITH,AR,SEBASTIAN,16.6,4093.0,Not Available,1.01,4.5,0.87,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+490017,BON SECOURS MARYVIEW MEDICAL CENTER,VA,PORTSMOUTH CITY,16.3,3420.0,Not Available,1.01,3.0,0.98,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+220066,MERCY MEDICAL CTR,MA,HAMPDEN,17.5,3061.0,Not Available,1.01,4.2,0.85,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+060014,HCA HealthOne Presbyterian St. Lukes,CO,DENVER,17.0,1628.0,Not Available,1.01,3.6,1.24,Acute Care Hospitals,Government,2.0,High cost / High readmissions
+050235,PROVIDENCE SAINT JOSEPH MEDICAL CTR,CA,LOS ANGELES,18.3,6160.0,Not Available,1.01,3.7,0.84,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+050167,SAN JOAQUIN GENERAL HOSPITAL,CA,SAN JOAQUIN,17.3,1112.0,Not Available,1.01,4.0,2.09,Acute Care Hospitals,Government,2.0,High cost / High readmissions
+050308,EL CAMINO HEALTH,CA,SANTA CLARA,16.3,7873.0,Not Available,1.01,2.6,1.03,Acute Care Hospitals,Government,4.0,High cost / High readmissions
+510022,CHARLESTON AREA MEDICAL CENTER,WV,KANAWHA,16.9,13260.0,Not Available,1.01,3.5,2.09,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+050289,AHMC SETON MEDICAL CENTER,CA,SAN MATEO,17.8,1177.0,Not Available,1.01,4.4,1.07,Acute Care Hospitals,For-profit,1.0,High cost / High readmissions
+260020,MERCY HOSPITAL ST LOUIS,MO,ST. LOUIS,17.1,13710.0,Not Available,1.01,2.7,0.64,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+040084,SALINE MEMORIAL HOSPITAL,AR,SALINE,16.6,1598.0,Not Available,1.01,5.3,0.9,Acute Care Hospitals,For-profit,3.0,High cost / High readmissions
+040118,"BAPTIST MEMORIAL HOSPITAL JONESBORO, INC.",AR,CRAIGHEAD,17.4,5039.0,Not Available,1.01,3.3,0.78,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+050060,COMMUNITY REGIONAL MEDICAL CENTER,CA,FRESNO,16.8,6956.0,Not Available,1.01,3.2,0.97,Acute Care Hospitals,Non-profit,1.0,High cost / High readmissions
+220052,SIGNATURE HEALTHCARE BROCKTON HOSPITAL,MA,PLYMOUTH,17.0,2740.0,Not Available,1.01,3.5,1.03,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+100049,HCA FLORIDA HIGHLANDS HOSPITAL,FL,HIGHLANDS,16.3,1615.0,Not Available,1.01,3.9,0.97,Acute Care Hospitals,For-profit,3.0,High cost / High readmissions
+100057,ADVENTHEALTH WATERMAN,FL,LAKE,17.4,9417.0,Not Available,1.01,3.7,0.91,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+100062,ADVENTHEALTH OCALA,FL,MARION,16.7,9136.0,Not Available,1.01,4.1,0.71,Acute Care Hospitals,Government,4.0,High cost / High readmissions
+220073,BROWN UNIVERSITY HEALTH MORTON HOSPITAL,MA,BRISTOL,17.5,2851.0,Not Available,1.01,4.9,0.81,Acute Care Hospitals,For-profit,1.0,High cost / High readmissions
+490112,CJW MEDICAL CENTER,VA,RICHMOND CITY,17.1,13684.0,Not Available,1.01,3.9,0.93,Acute Care Hospitals,For-profit,4.0,High cost / High readmissions
+110192,PIEDMONT EASTSIDE MEDICAL CENTER,GA,GWINNETT,16.8,4250.0,Not Available,1.01,4.1,0.9,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+140115,THOREK MEMORIAL HOSPITAL,IL,COOK,21.2,362.0,Not Available,1.01,3.9,1.36,Acute Care Hospitals,Non-profit,,High cost / High readmissions
+360276,HMHP ST ELIZABETH BOARDMAN HEALTH CENTER,OH,MAHONING,17.2,6077.0,Not Available,1.01,4.1,0.92,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+180040,UOFL HEALTH - JEWISH HOSPITAL and Mary & Elizabeth Hospital,KY,JEFFERSON,17.3,8479.0,Not Available,1.01,4.5,1.38,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+180092,CLARK REGIONAL MEDICAL CENTER,KY,CLARK,16.6,1688.0,Not Available,1.01,4.5,0.95,Acute Care Hospitals,For-profit,3.0,High cost / High readmissions
+260110,MERCY HOSPITAL SOUTHEAST,MO,CAPE GIRARDEAU,17.6,2976.0,Not Available,1.01,4.3,0.75,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+230071,STRAITH HOSPITAL FOR SPECIAL SURGERY,MI,OAKLAND,24.3,403.0,Not Available,1.01,3.9,,Acute Care Hospitals,Non-profit,,High cost / High readmissions
+230041,MCLAREN BAY REGION,MI,BAY,17.4,5034.0,Not Available,1.01,4.2,0.96,Acute Care Hospitals,Non-profit,1.0,High cost / High readmissions
+230077,MYMICHIGAN MEDICAL CENTER SAGINAW,MI,SAGINAW,16.5,2645.0,Not Available,1.01,4.5,1.11,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+100191,HCA FLORIDA TRINITY HOSPITAL,FL,PASCO,17.0,5656.0,Not Available,1.01,3.7,0.82,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+450032,CHRISTUS GOOD SHEPHERD MEDICAL CENTER,TX,GREGG,17.5,6984.0,Not Available,1.01,3.5,0.93,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+080009,"BAYHEALTH HOSPITAL, SUSSEX CAMPUS",DE,SUSSEX,16.9,3280.0,Not Available,1.01,3.7,1.72,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+100253,JUPITER MEDICAL CENTER,FL,PALM BEACH,17.7,8420.0,Not Available,1.01,3.9,1.23,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+360359,UNIVERSITY HOSPITALS AHUJA MEDICAL CENTER,OH,CUYAHOGA,17.5,5834.0,Not Available,1.01,3.5,0.87,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+100254,HCA FLORIDA CAPITAL HOSPITAL,FL,LEON,18.1,4984.0,Not Available,1.01,3.2,0.84,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+360159,ADENA REGIONAL MEDICAL CENTER,OH,ROSS,17.0,4195.0,Not Available,1.01,3.9,1.26,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+490075,SOVAH HEALTH DANVILLE,VA,DANVILLE CITY,16.9,4216.0,Not Available,1.01,4.5,0.81,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+360013,WILSON MEMORIAL HOSPITAL,OH,SHELBY,16.3,684.0,Not Available,1.01,4.9,0.94,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+360041,PARMA COMMUNITY GENERAL HOSPITAL,OH,CUYAHOGA,17.0,5435.0,Not Available,1.01,3.8,0.75,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+110015,TANNER MEDICAL CENTER VILLA RICA,GA,CARROLL,18.0,1597.0,Not Available,1.01,3.7,0.96,Acute Care Hospitals,Government,3.0,High cost / High readmissions
+340132,MARIA PARHAM MEDICAL CENTER,NC,VANCE,16.5,1589.0,Not Available,1.01,4.7,1.05,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+140011,HERRIN HOSPITAL,IL,WILLIAMSON,17.4,2445.0,Not Available,1.01,4.3,1.22,Acute Care Hospitals,Non-profit,1.0,High cost / High readmissions
+110107,ATRIUM HEALTH NAVICENT THE MEDICAL CENTER,GA,BIBB,16.6,9399.0,Not Available,1.01,4.5,0.98,Acute Care Hospitals,Government,2.0,High cost / High readmissions
+110113,BURKE MEDICAL CENTER,GA,BURKE,16.7,280.0,Not Available,1.01,3.9,0.95,Acute Care Hospitals,For-profit,,High cost / High readmissions
+060065,HCA HEALTHONE MOUNTAIN RIDGE,CO,ADAMS,17.5,2434.0,Not Available,1.01,4.2,1.2,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+330401,ST CATHERINE OF SIENA HOSPITAL,NY,SUFFOLK,17.8,4934.0,Not Available,1.01,3.1,0.73,Acute Care Hospitals,Non-profit,5.0,High cost / High readmissions
+150069,NORTON-KING'S DAUGHTERS' HEALTH,IN,JEFFERSON,17.1,1055.0,Not Available,1.01,5.3,0.99,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+150126,FRANCISCAN HEALTH CROWN POINT,IN,LAKE,16.4,4753.0,Not Available,1.01,4.1,1.06,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+330160,STATEN ISLAND UNIVERSITY HOSPITAL,NY,RICHMOND,18.2,13816.0,Not Available,1.01,3.2,1.11,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+330028,RICHMOND UNIVERSITY MEDICAL CENTER,NY,RICHMOND,19.5,3181.0,Not Available,1.01,4.2,0.91,Acute Care Hospitals,Non-profit,1.0,High cost / High readmissions
+330080,LINCOLN MEDICAL & MENTAL HEALTH CENTER,NY,BRONX,18.6,3089.0,Not Available,1.01,3.6,0.99,Acute Care Hospitals,Government,2.0,High cost / High readmissions
+140308,MERCYHEALTH HOSPITAL & PHYSICIAN CLINIC-CRYSTAL LA,IL,MC HENRY,16.7,131.0,Not Available,1.01,4.0,0.98,Acute Care Hospitals,Non-profit,,High cost / High readmissions
+150023,UNION HOSPITAL INC,IN,VIGO,17.3,7019.0,Not Available,1.01,4.6,1.13,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+140182,ADVOCATE ILLINOIS MASONIC MEDICAL CENTER,IL,COOK,16.9,4078.0,Not Available,1.01,2.9,1.09,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+670080,SETON MEDICAL CENTER HARKER HEIGHTS,TX,BELL,17.2,1422.0,Not Available,1.01,4.0,0.89,Acute Care Hospitals,For-profit,4.0,High cost / High readmissions
+300012,ELLIOT HOSPITAL,NH,HILLSBOROUGH,16.9,4381.0,Not Available,1.01,4.9,1.09,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+250001,UNIVERSITY OF MISSISSIPPI MED CENTER,MS,HINDS,17.8,5511.0,Not Available,1.01,4.1,1.69,Acute Care Hospitals,Government,2.0,High cost / High readmissions
+190316,THE GENERAL,LA,E. BATON ROUGE,16.6,319.0,Not Available,1.01,4.1,,Acute Care Hospitals,Non-profit,,High cost / High readmissions
+250057,KING'S DAUGHTERS MEDICAL CENTER-BROOKHAVEN,MS,LINCOLN,17.5,704.0,Not Available,1.01,5.7,0.91,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+230151,BEAUMONT HOSPITAL - FARMINGTON HILLS,MI,OAKLAND,16.8,4696.0,Not Available,1.01,3.9,1.24,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+670077,HOUSTON METHODIST WEST HOSPITAL,TX,HARRIS,17.1,6172.0,Not Available,1.01,3.5,0.59,Acute Care Hospitals,Non-profit,5.0,High cost / High readmissions
+390058,UPMC CARLISLE,PA,CUMBERLAND,16.9,2422.0,Not Available,1.01,3.9,0.9,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+100265,MEASE COUNTRYSIDE HOSPITAL,FL,PINELLAS,17.1,10398.0,Not Available,1.01,4.8,0.99,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+360098,LAKE HEALTH,OH,LAKE,16.7,5673.0,Not Available,1.01,3.7,0.73,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+390233,UPMC HANOVER,PA,YORK,17.8,3450.0,Not Available,1.01,3.8,1.04,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+100267,HCA FLORIDA ENGLEWOOD HOSPITAL,FL,SARASOTA,16.6,2506.0,Not Available,1.01,4.0,0.82,Acute Care Hospitals,For-profit,3.0,High cost / High readmissions
+260065,MERCY HOSPITAL SPRINGFIELD,MO,GREENE,16.3,4568.0,Not Available,1.01,3.7,0.83,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+250099,GREENWOOD LEFLORE HOSPITAL,MS,LEFLORE,16.3,282.0,Not Available,1.01,4.4,0.97,Acute Care Hospitals,Government,1.0,High cost / High readmissions
+260141,UNIVERSITY OF MISSOURI HEALTH CARE,MO,BOONE,16.5,9268.0,Not Available,1.01,4.7,1.12,Acute Care Hospitals,Government,3.0,High cost / High readmissions
+420010,CAROLINA PINES REGIONAL MEDICAL CENTER,SC,DARLINGTON,18.1,1210.0,Not Available,1.01,4.4,1.12,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+390338,LEHIGH VALLEY HOSPITAL - DICKSON CITY,PA,LACKAWANNA,19.2,1250.0,Not Available,1.01,3.7,0.99,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+440035,VANDERBILT CLARKSVILLE HOSPITAL,TN,MONTGOMERY,17.8,3563.0,Not Available,1.01,5.6,0.87,Acute Care Hospitals,For-profit,1.0,High cost / High readmissions
+440003,HIGHPOINT HEALTH-SUMNER WITH ASCENSION SAINT THOMA,TN,SUMNER,16.6,4044.0,Not Available,1.01,4.4,1.09,Acute Care Hospitals,For-profit,3.0,High cost / High readmissions
+100075,ST JOSEPHS HOSPITAL,FL,HILLSBOROUGH,18.3,19663.0,Not Available,1.01,4.0,0.87,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+100077,Adventhealth Port Charlotte,FL,CHARLOTTE,17.2,5005.0,Not Available,1.01,4.9,0.98,Acute Care Hospitals,For-profit,1.0,High cost / High readmissions
+100156,HCA FLORIDA LAKE CITY HOSPITAL,FL,COLUMBIA,17.9,3892.0,Not Available,1.01,4.5,0.92,Acute Care Hospitals,For-profit,3.0,High cost / High readmissions
+100189,HCA FLORIDA NORTHWEST HOSPITAL,FL,BROWARD,18.5,5426.0,Not Available,1.01,3.8,0.78,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+040022,NORTHWEST MEDICAL CENTER-SPRINGDALE,AR,WASHINGTON,16.7,2958.0,Not Available,1.01,4.1,0.87,Acute Care Hospitals,For-profit,3.0,High cost / High readmissions
+010055,FLOWERS HOSPITAL,AL,HOUSTON,16.5,4710.0,Not Available,1.01,4.8,0.58,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+460011,CASTLEVIEW HOSPITAL,UT,CARBON,16.4,604.0,Not Available,1.01,4.6,0.9,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+450654,STARR COUNTY MEMORIAL HOSPITAL,TX,STARR,16.3,400.0,Not Available,1.01,3.4,,Acute Care Hospitals,Government,2.0,High cost / High readmissions
+010085,DECATUR MORGAN HOSPITAL - DECATUR CAMPUS,AL,MORGAN,16.3,3204.0,Not Available,1.01,5.5,1.22,Acute Care Hospitals,Government,3.0,High cost / High readmissions
+010104,GRANDVIEW MEDICAL CENTER,AL,JEFFERSON,16.9,10856.0,Not Available,1.01,4.0,0.69,Acute Care Hospitals,For-profit,3.0,High cost / High readmissions
+010126,TROY REGIONAL MEDICAL CENTER,AL,PIKE,16.6,310.0,Not Available,1.01,5.7,1.05,Acute Care Hospitals,Government,4.0,High cost / High readmissions
+010006,NORTH ALABAMA MEDICAL CENTER,AL,LAUDERDALE,18.0,5857.0,Not Available,1.01,5.1,0.97,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+010113,MOBILE INFIRMARY MEDICAL CENTER,AL,MOBILE,16.3,9129.0,Not Available,1.0,3.9,1.07,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+030147,BANNER OCOTILLO MEDICAL CENTER,AZ,MARICOPA,16.5,1302.0,Not Available,1.0,3.7,0.91,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+490053,JOHNSTON MEMORIAL HOSPITAL,VA,WASHINGTON,17.6,2887.0,Not Available,1.0,4.6,0.9,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+490116,LEWISGALE HOSPITAL PULASKI,VA,PULASKI,17.8,550.0,Not Available,1.0,4.7,0.97,Acute Care Hospitals,For-profit,4.0,High cost / High readmissions
+510023,"WEIRTON MEDICAL CENTER, INC",WV,HANCOCK,19.1,3522.0,Not Available,1.0,5.2,0.96,Acute Care Hospitals,Government,1.0,High cost / High readmissions
+050236,ADVENTIST HEALTH SIMI VALLEY,CA,VENTURA,17.8,3152.0,Not Available,1.0,4.0,0.91,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+050242,DOMINICAN HOSPITAL,CA,SANTA CRUZ,16.4,4820.0,Not Available,1.0,3.4,1.46,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+050320,HIGHLAND HOSPITAL,CA,ALAMEDA,16.7,1964.0,Not Available,1.0,3.3,0.88,Acute Care Hospitals,Government,1.0,High cost / High readmissions
+050336,ADVENTIST HEALTH LODI MEMORIAL,CA,SAN JOAQUIN,16.4,2932.0,Not Available,1.0,4.1,0.87,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+050567,PROVIDENCE MISSION HOSPITAL,CA,ORANGE,16.6,8411.0,Not Available,1.0,3.6,0.94,Acute Care Hospitals,Non-profit,5.0,High cost / High readmissions
+050110,LOMPOC VALLEY MEDICAL CENTER,CA,SANTA BARBARA,16.4,723.0,Not Available,1.0,5.1,1.06,Acute Care Hospitals,Government,1.0,High cost / High readmissions
+050159,VENTURA COUNTY MEDICAL CENTER,CA,VENTURA,17.3,1931.0,Not Available,1.0,4.2,0.95,Acute Care Hospitals,Government,2.0,High cost / High readmissions
+450610,MEMORIAL HERMANN MEMORIAL CITY HOSPITAL,TX,HARRIS,16.6,6805.0,Not Available,1.0,3.1,0.82,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+450644,HCA HOUSTON HEALTHCARE WEST,TX,HARRIS,16.9,2426.0,Not Available,1.0,3.4,0.83,Acute Care Hospitals,For-profit,1.0,High cost / High readmissions
+390270,GEISINGER WYOMING VALLEY MEDICAL CENTER,PA,LUZERNE,17.1,8744.0,Not Available,1.0,3.0,0.88,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+420051,MCLEOD REGIONAL MEDICAL CENTER-PEE DEE,SC,FLORENCE,17.0,10989.0,Not Available,1.0,3.0,1.27,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+420105,MCLEOD LORIS  HOSPITAL,SC,HORRY,16.9,6684.0,Not Available,1.0,4.1,0.78,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+100080,HCA FLORIDA JFK HOSPITAL,FL,PALM BEACH,18.4,12313.0,Not Available,1.0,4.0,0.8,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+100128,TAMPA GENERAL HOSPITAL,FL,HILLSBOROUGH,16.6,13113.0,Not Available,1.0,2.9,1.33,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+100157,LAKELAND REGIONAL MEDICAL CENTER,FL,POLK,18.6,18413.0,Not Available,1.0,3.2,1.38,Acute Care Hospitals,Non-profit,1.0,High cost / High readmissions
+100268,WEST BOCA MEDICAL CENTER,FL,PALM BEACH,16.8,2813.0,Not Available,1.0,3.7,0.91,Acute Care Hospitals,For-profit,3.0,High cost / High readmissions
+100275,WELLINGTON REGIONAL MEDICAL CENTER,FL,PALM BEACH,18.0,5755.0,Not Available,1.0,4.2,0.78,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+100286,PHYSICIANS REGIONAL MEDICAL CENTER - PINE RIDGE,FL,COLLIER,18.3,10252.0,Not Available,1.0,4.3,0.76,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+100287,GOOD SAMARITAN MEDICAL CENTER,FL,PALM BEACH,17.3,4242.0,Not Available,1.0,3.6,1.05,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+100362,BAYCARE HOSPITAL WESLEY CHAPEL,FL,PASCO,16.9,1326.0,Not Available,1.0,3.1,0.92,Acute Care Hospitals,For-profit,,High cost / High readmissions
+390032,ALLEGHENY VALLEY HOSPITAL,PA,ALLEGHENY,16.9,1663.0,Not Available,1.0,3.6,0.93,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+390139,BRYN MAWR HOSPITAL,PA,MONTGOMERY,16.6,6189.0,Not Available,1.0,2.9,0.85,Acute Care Hospitals,Non-profit,5.0,High cost / High readmissions
+390153,PAOLI HOSPITAL,PA,CHESTER,16.6,7799.0,Not Available,1.0,3.1,0.75,Acute Care Hospitals,Non-profit,5.0,High cost / High readmissions
+390174,THOMAS JEFFERSON UNIVERSITY HOSPITAL,PA,PHILADELPHIA,16.5,11525.0,Not Available,1.0,3.0,1.6,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+390185,LEHIGH VALLEY HOSPITAL - HAZLETON,PA,LUZERNE,17.9,2447.0,Not Available,1.0,4.3,1.19,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+390195,MAIN LINE HOSPITAL LANKENAU,PA,MONTGOMERY,16.5,8534.0,Not Available,1.0,3.0,1.18,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+140052,OSF SAINT ANTHONY'S HEALTH CENTER,IL,MADISON,16.9,1032.0,Not Available,1.0,4.4,0.97,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+140084,VISTA MEDICAL CENTER EAST,IL,LAKE,18.1,1271.0,Not Available,1.0,4.2,0.89,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+360143,MARYMOUNT HOSPITAL,OH,CUYAHOGA,16.4,3721.0,Not Available,1.0,2.6,0.94,Acute Care Hospitals,Non-profit,5.0,High cost / High readmissions
+360179,BETHESDA NORTH,OH,HAMILTON,17.3,12907.0,Not Available,1.0,4.0,1.11,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+360354,WEST CHESTER HOSPITAL,OH,BUTLER,16.8,4704.0,Not Available,1.0,3.6,0.73,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+370023,"DUNCAN REGIONAL HOSPITAL, INC",OK,STEPHENS,16.7,1773.0,Not Available,1.0,4.3,1.05,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+100204,HCA FLORIDA NORTH FLORIDA HOSPITAL,FL,ALACHUA,17.6,12094.0,Not Available,1.0,3.6,0.95,Acute Care Hospitals,For-profit,3.0,High cost / High readmissions
+100252,HCA FLORIDA RAULERSON HOSPITAL,FL,OKEECHOBEE,16.8,1673.0,Not Available,1.0,4.2,0.9,Acute Care Hospitals,For-profit,3.0,High cost / High readmissions
+100260,ST LUCIE MEDICAL CENTER,FL,ST. LUCIE,18.3,5785.0,Not Available,1.0,3.7,0.88,Acute Care Hospitals,For-profit,1.0,High cost / High readmissions
+440084,SWEETWATER HOSPITAL ASSOCIATION,TN,MONROE,17.9,841.0,Not Available,1.0,5.9,0.96,Acute Care Hospitals,Non-profit,1.0,High cost / High readmissions
+440109,HARDIN MEDICAL CENTER,TN,HARDIN,17.3,418.0,Not Available,1.0,5.7,1.2,Acute Care Hospitals,Government,2.0,High cost / High readmissions
+080007,BEEBE MEDICAL CENTER,DE,SUSSEX,16.8,7068.0,Not Available,1.0,4.3,2.41,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+100006,ORLANDO HEALTH,FL,ORANGE,17.2,25783.0,Not Available,1.0,2.6,0.88,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+100023,HCA FLORIDA CITRUS HOSPITAL,FL,CITRUS,17.9,6203.0,Not Available,1.0,5.5,0.87,Acute Care Hospitals,Government,2.0,High cost / High readmissions
+100025,SACRED HEART HOSPITAL,FL,ESCAMBIA,16.8,6605.0,Not Available,1.0,4.7,0.75,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+100043,MEASE DUNEDIN HOSPITAL,FL,PINELLAS,17.1,2430.0,Not Available,1.0,4.1,0.86,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+330264,MONTEFIORE ST LUKE'S CORNWALL,NY,ORANGE,16.4,3546.0,Not Available,1.0,3.2,1.24,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+340042,ONSLOW MEMORIAL HOSPITAL,NC,ONSLOW,17.6,1904.0,Not Available,1.0,5.3,1.15,Acute Care Hospitals,Government,1.0,High cost / High readmissions
+340075,"BLUE RIDGE HEALTHCARE HOSPITALS, INC",NC,BURKE,16.3,2866.0,Not Available,1.0,4.5,0.95,Acute Care Hospitals,For-profit,4.0,High cost / High readmissions
+360011,MARION GENERAL HOSPITAL,OH,MARION,17.9,3781.0,Not Available,1.0,3.7,0.74,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+110031,WELLSTAR SPALDING MEDICAL CENTER,GA,SPALDING,17.2,2926.0,Not Available,1.0,3.8,0.99,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+110038,ARCHBOLD MEMORIAL HOSPITAL,GA,THOMAS,16.9,3144.0,Not Available,1.0,4.2,1.63,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+110129,ST FRANCIS HOSPITAL- EMORY HEALTHCARE,GA,MUSCOGEE,17.1,4147.0,Not Available,1.0,3.9,0.82,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+110201,PIEDMONT MACON NORTH HOSPITAL,GA,BIBB,16.4,908.0,Not Available,1.0,4.1,0.96,Acute Care Hospitals,For-profit,4.0,High cost / High readmissions
+140015,BLESSING HOSPITAL,IL,ADAMS,17.4,5496.0,Not Available,1.0,4.3,1.01,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+140166,ST MARYS HOSPITAL,IL,MACON,17.5,1213.0,Not Available,1.0,4.1,1.23,Acute Care Hospitals,Non-profit,1.0,High cost / High readmissions
+140202,ADVOCATE CONDELL MEDICAL CENTER,IL,LAKE,16.3,8082.0,Not Available,1.0,3.4,0.82,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+140252,NORTHWEST COMMUNITY HOSPITAL 1,IL,COOK,16.6,10184.0,Not Available,1.0,3.2,1.1,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+330013,ALBANY MEDICAL CENTER HOSPITAL,NY,ALBANY,17.3,11272.0,Not Available,1.0,3.8,1.05,Acute Care Hospitals,Non-profit,1.0,High cost / High readmissions
+330107,PECONIC BAY MEDICAL CENTER,NY,SUFFOLK,17.5,4918.0,Not Available,1.0,3.8,1.06,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+330218,OSWEGO HOSPITAL,NY,OSWEGO,17.8,1574.0,Not Available,1.0,4.4,1.11,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+180009,KING'S DAUGHTERS' MEDICAL CENTER,KY,BOYD,17.2,7710.0,Not Available,1.0,3.2,0.96,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+180010,SAINT JOSEPH HOSPITAL,KY,FAYETTE,17.3,6174.0,Not Available,1.0,3.3,1.12,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+180080,BAPTIST HEALTH CORBIN,KY,WHITLEY,16.4,2205.0,Not Available,1.0,4.0,0.87,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+180088,"NORTON HOSPITALS, INC",KY,JEFFERSON,17.0,22441.0,Not Available,1.0,4.7,1.17,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+140125,GATEWAY REGIONAL MEDICAL CENTER,IL,MADISON,17.5,401.0,Not Available,1.0,4.8,0.96,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+220111,GOOD SAMARITAN MEDICAL CENTER,MA,PLYMOUTH,18.6,4894.0,Not Available,1.0,4.4,0.81,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+230141,MCLAREN FLINT,MI,GENESEE,16.6,7590.0,Not Available,1.0,4.4,0.74,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+260113,MISSOURI DELTA MEDICAL CENTER,MO,SCOTT,17.3,1166.0,Not Available,1.0,4.3,0.99,Acute Care Hospitals,Non-profit,2.0,High cost / High readmissions
+260119,POPLAR BLUFF REGIONAL MEDICAL CENTER,MO,BUTLER,17.3,3162.0,Not Available,1.0,4.2,0.98,Acute Care Hospitals,For-profit,2.0,High cost / High readmissions
+230254,ASCENSION PROVIDENCE ROCHESTER HOSPITAL,MI,OAKLAND,17.0,4168.0,Not Available,1.0,4.0,1.03,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+250058,SOUTH CENTRAL REG MED CTR,MS,JONES,18.6,2034.0,Not Available,1.0,7.6,2.06,Acute Care Hospitals,Government,1.0,High cost / High readmissions
+250078,FORREST GENERAL HOSPITAL,MS,FORREST,17.1,9211.0,Not Available,1.0,4.6,0.94,Acute Care Hospitals,Government,2.0,High cost / High readmissions
+250141,BAPTIST MEMORIAL HOSPITAL DESOTO,MS,DE SOTO,17.3,6917.0,Not Available,1.0,2.7,1.28,Acute Care Hospitals,For-profit,3.0,High cost / High readmissions
+220031,BOSTON MEDICAL CENTER,MA,SUFFOLK,16.5,4959.0,Not Available,1.0,3.1,1.48,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+220070,MELROSEWAKEFIELD HEALTHCARE,MA,MIDDLESEX,16.3,3726.0,Not Available,1.0,3.1,1.06,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+100045,ADVENTHEALTH DELAND,FL,VOLUSIA,16.4,4979.0,Not Available,1.0,3.4,0.88,Acute Care Hospitals,Non-profit,4.0,High cost / High readmissions
+100052,WINTER HAVEN HOSPITAL,FL,POLK,18.1,8606.0,Not Available,1.0,4.5,1.27,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+450152,ADVENTHEALTH CENTRAL TEXAS,TX,BELL,17.7,1832.0,Not Available,1.0,3.7,0.86,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+450184,MEMORIAL HERMANN HOSPITAL SYSTEM,TX,HARRIS,16.7,26094.0,Not Available,1.0,3.0,0.75,Acute Care Hospitals,Non-profit,3.0,High cost / High readmissions
+450484,WOODLAND HEIGHTS MEDICAL CENTER,TX,ANGELINA,18.5,2783.0,Not Available,1.0,4.1,0.99,Acute Care Hospitals,For-profit,3.0,High cost / High readmissions

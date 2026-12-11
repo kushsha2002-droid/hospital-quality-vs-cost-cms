@@ -1,0 +1,4 @@
+outcome,hospitals,correlation_with_spending,correlation_ci_low,correlation_ci_high,effect_per_0.10_spending,effect_unit,effect_ci_low,effect_ci_high
+Readmission rate (hospital-wide 30-day),2851,0.294,0.260,0.326,0.198,percentage points,0.140,0.255
+Death rate (hospital-wide 30-day),2847,0.128,0.093,0.163,0.091,percentage points,0.059,0.123
+Patient safety composite (PSI 90),2709,-0.005,-0.042,0.032,0.009,index points,0.001,0.017

@@ -1,0 +1,7 @@
+measure_id,measure,hospitals,spearman,p
+READM_30_AMI,Acute Myocardial Infarction (AMI) 30-Day Readmission Rate,1819,0.15581721978305685,2.359523342318908e-11
+READM_30_CABG,Rate of readmission for CABG,919,0.08831319177471544,0.007388489271708293
+READM_30_COPD,Rate of readmission for chronic obstructive pulmonary disease (COPD) patients,2521,0.07646144997769748,0.00012162954461543936
+READM_30_HF,Heart failure (HF) 30-Day Readmission Rate,2607,0.09346775452702002,1.7483394504324891e-06
+READM_30_HIP_KNEE,Rate of readmission after hip/knee replacement,1503,0.04261521403662826,0.09863540035445516
+READM_30_PN,Pneumonia (PN) 30-Day Readmission Rate,2683,0.15917859950696797,1.0934149221498534e-16
